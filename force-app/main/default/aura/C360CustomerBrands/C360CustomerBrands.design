@@ -1,0 +1,19 @@
+<design:component>
+    <design:attribute name="BrandName1" label="Brand Name1"/>
+    <design:attribute name="BrandImage1" label="Brand Image1"/>
+    
+    <design:attribute name="BrandName2" label="Brand Name2"/>
+    <design:attribute name="BrandImage2" label="Brand Image2"/>
+    
+    <design:attribute name="BrandName3" label="Brand Name3"/>
+    <design:attribute name="BrandImage3" label="Brand Image3"/>
+    
+    <design:attribute name="BrandName4" label="Brand Name4"/>
+    <design:attribute name="BrandImage4" label="Brand Image4"/>
+    
+    <design:attribute name="BrandName5" label="Brand Name5"/>
+    <design:attribute name="BrandImage5" label="Brand Image5"/>
+    
+    <design:attribute name="BrandName6" label="Brand Name6"/>
+    <design:attribute name="BrandImage6" label="Brand Image6"/>
+</design:component>

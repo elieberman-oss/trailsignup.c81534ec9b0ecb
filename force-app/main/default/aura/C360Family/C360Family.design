@@ -1,0 +1,18 @@
+<design:component >
+    <design:attribute name="FamilyName" label="Household Family Name"/>
+    <design:attribute name="Icon" label="Component Icon" description="Using the lightning design system, add an icon for this component"/>
+    <design:attribute name="HouseholdMember1Image" label="Household Member One Image" description="Upload and insert image URL"/>
+    <design:attribute name="HouseholdMember1Name" label="Household Member One Name"/>
+    <design:attribute name="HouseholdMember1Title" label="Household Member One Role"/>
+    <design:attribute name="HouseholdMember1Age" label="Household Member One Age"/>
+    <design:attribute name="HouseholdMember2Image" label="Household Member Two Image" description="Upload and insert image URL"/>
+    <design:attribute name="HouseholdMember2Name" label="Household Member Two Name"/>
+    <design:attribute name="HouseholdMember2Title" label="Household Member Two Role"/>
+    <design:attribute name="HouseholdMember2Age" label="Household Member Two Age"/>
+    <design:attribute name="HouseholdMember3Image" label="Household Member Three Image" description="Upload and insert image URL"/>
+    <design:attribute name="HouseholdMember3Name" label="Household Member Three Name"/>
+    <design:attribute name="HouseholdMember3Title" label="Household Member Three Role"/>
+    <design:attribute name="HouseholdMember3Age" label="Household Member Three Age"/>
+    <design:attribute name="AdditionalMembers" label="Additional Rows for Table"/>
+
+</design:component>

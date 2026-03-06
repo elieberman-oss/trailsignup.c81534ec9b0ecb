@@ -1,0 +1,28 @@
+<template>
+    <div>
+        <div class="slds-trial-header slds-grid banner">
+            <div class="slds-grid slds-grid_vertical-align-center slds-align_absolute-center">
+                <span class="slds-m-horizontal_x-small">{bannerText}</span>
+                <!-- <a href={checkoutUrl} class="slds-button slds-button_brand checkoutBtn">{btnText}</a>{checkoutUrl} -->
+                <!-- 
+
+                The following line is the pre-production/legacy working code that was in use prior to next-gen migration.
+                The line will direct the button to navigate to the product page to checkout.
+                It was disabled until we can re-enable commerce in the NextGen Tech IDO. 
+                It can be re-enabled once commerce is re-enabled.
+
+                <button class="slds-button slds-button_brand checkoutBtn" onclick={navigateToProduct}>{btnText}</button>
+                -->
+
+                <!-- the following line is temporary until commerce can be re-enabled. -->
+                <button class="slds-button slds-button_brand checkoutBtn" onclick={bannerLink}>{btnText}</button>
+
+            </div>
+        </div>
+    </div>
+    <div class="wrap">
+        <img src={bgImg} />
+        <div class="content">
+        </div>
+    </div>
+</template>

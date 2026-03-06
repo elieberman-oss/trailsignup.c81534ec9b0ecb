@@ -1,0 +1,3 @@
+<design:component label="Mockenstein Predictions">
+    <design:attribute name="cardTitle" label="Card Title" />
+</design:component>

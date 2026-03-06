@@ -1,0 +1,39 @@
+.THIS .no-underline{
+    text-decoration:none;
+    color: rgb(62, 62, 60);
+}
+.THIS .subheader{
+    padding-top:3px;
+    font-size:13px;
+    margin-left:30px;
+    color:#2B2826;
+    
+}
+.THIS .GA360-metric{
+    font-size: 18px;
+    
+}
+.THIS .metric-title{
+   color: #555555;
+}
+.THIS .green-icon .slds-icon{
+    fill: #027E46;
+    
+}
+.THIS .red-icon .slds-icon{
+    fill: rgb(194, 57, 52);
+    
+    
+}
+.THIS .slds-m-horizontal_small {
+    margin-top:10px;
+}
+
+.THIS .slds-card__footer {
+    background-color: #00920f;
+    color: white;
+}
+
+.THIS .slds-button {
+    color: white !important;
+}

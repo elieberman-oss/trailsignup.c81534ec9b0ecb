@@ -1,0 +1,65 @@
+<design:component>
+    <design:attribute name="metricHex" label="Metric Color"/>
+    <design:attribute name="custVisits" label="Metric One"/>
+    <design:attribute name="custVisitsValue" label="Metric One Value"/>
+    <design:attribute name="avgCustSpend" label="Metric Two"/>
+    <design:attribute name="avgCustSpendValue" label="Metric Two Value"/>
+    <design:attribute name="prefStore" label="Metric Three"/>
+    <design:attribute name="prefStoreValue" label="Metric Three Value"/>    
+
+    <design:attribute name="orderType" label="Order Type"/>
+    
+    <design:attribute name="StoreName1" label="Store Name1"/>
+    <design:attribute name="DateOfPurchase1" label="Date Of Purchase1"/>
+    <design:attribute name="Price1" label="Price1"/>
+    <design:attribute name="Logo1" label="Logo1"/>
+    
+    <design:attribute name="StoreName2" label="Store Name2"/>
+    <design:attribute name="DateOfPurchase2" label="Date Of Purchase2"/>
+    <design:attribute name="Price2" label="Price2"/>
+    <design:attribute name="Logo2" label="Logo2"/>
+    
+    <design:attribute name="StoreName3" label="Store Name3"/>
+    <design:attribute name="DateOfPurchase3" label="Date Of Purchase3"/>
+    <design:attribute name="Price3" label="Price3"/>
+    <design:attribute name="Logo3" label="Logo3"/>
+    
+    <design:attribute name="StoreName4" label="Store Name4"/>
+    <design:attribute name="DateOfPurchase4" label="Date Of Purchase4"/>
+    <design:attribute name="Price4" label="Price4"/>
+    <design:attribute name="Logo4" label="Logo4"/>
+    
+        <design:attribute name="orderType2" label="Second Order Type"/>      
+    
+    <design:attribute name="StoreName5" label="Store Name5"/>
+    <design:attribute name="DateOfPurchase5" label="DateOfPurchase5"/>
+    <design:attribute name="Price5" label="Price5"/>
+    <design:attribute name="Logo5" label="Logo5"/>
+    
+    <design:attribute name="StoreName6" label="Store Name6"/>
+    <design:attribute name="DateOfPurchase6" label="Date Of Purchase6"/>
+    <design:attribute name="Price6" label="Price6"/>
+    <design:attribute name="Logo6" label="Logo6"/>
+    
+    <design:attribute name="StoreName7" label="Store Name7"/>
+    <design:attribute name="DateOfPurchase7" label="Date Of Purchase7"/>
+    <design:attribute name="Price7" label="Price7"/>
+    <design:attribute name="Logo7" label="Logo7"/>
+    
+    <design:attribute name="StoreName8" label="Store Name8"/>
+    <design:attribute name="DateOfPurchase8" label="Date Of Purchase8"/>
+    <design:attribute name="Price8" label="Price8"/>
+    <design:attribute name="Logo8" label="Logo8"/>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+</design:component>

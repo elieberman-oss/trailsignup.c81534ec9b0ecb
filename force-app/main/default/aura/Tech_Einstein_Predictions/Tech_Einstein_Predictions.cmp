@@ -1,0 +1,174 @@
+<aura:component implements="force:appHostable,flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId,forceCommunity:availableForAllPageTypes,force:lightningQuickAction" access="global" >
+    
+    <aura:attribute name="record" type="Object"
+                    description="The record object to be displayed"/>
+    <aura:attribute name="simpleRecord" type="Object"
+                    description="A simplified view record object to be displayed"/>
+    <aura:attribute name="recordError" type="String"
+                    description="An error message bound to force:recordData"/>
+    <aura:attribute name="recordFields" type="String[]" default="['Tech_Prediction_Percentage__c', 'Tech_Prediction_Label__c', 'Tech_vs_Last_Change__c', 'Tech_Prediction_Factor_1_Label__c', 'Tech_Prediction_Factor_1_Percentage__c', 'Tech_Prediction_Factor_2_Label__c','Tech_Prediction_Factor_2_Percentage__c','Tech_Prediction_Factor_3_Label__c', 'Tech_Prediction_Factor_3_Percentage__c', 'Tech_Prediction_Improve_1_Label__c', 'Tech_Prediction_Improve_1_Percentage__c', 'Tech_Prediction_Improve_2_Label__c', 'Tech_Prediction_Improve_2_Percentage__c', 'Tech_Prediction_Improve_3_Label__c', 'Tech_Prediction_Improve_3_Percentage__c']" /> 
+    
+    <force:recordData aura:id="record"
+                      fields="{! v.recordFields }"
+                      recordId="{! v.recordId }"
+                      targetError="{!v.recordError}"
+                      targetRecord="{!v.record}"
+                      targetFields ="{!v.simpleRecord}" 
+                      recordUpdated="{!c.handleRecordUpdated}"/>
+    
+    <aura:attribute name="showSpinner" type="Boolean" default="" />
+    <aura:attribute name="noData" type="Boolean" />
+    
+    <aura:attribute name="cardTitle" type="String" default="Einstein Predictions" /> 
+    
+    <aura:attribute name="data" type="Map" default="" />
+    <!--aura:handler name="init" value="{! this }" action="{! c.init }" /--> 
+    
+    <div class="slds-grid slds-wrap slds-is-relative" aura:id="" id="" style="border: 1px solid #ddd; border-radius: 0.5rem;">
+        
+        <lightning:spinner aura:id="nbaSpinner" class="{! v.showSpinner ? '' : 'slds-hide' }" variant="brand" 
+                           alternativeText="Loading" size="medium" />
+        
+        <div class="slds-size_1-of-1">
+            
+            <div class="top-card">
+                <div class="center-card">
+                    <h1 style="font-weight: bold;" class="slds-p-left_small slds-text-heading_small">
+                        {! v.cardTitle }
+                    </h1>
+                </div>
+                <div class="right-center-card">
+                    <img style="height: 4.75rem;" src="{!$SfdcSite.pathPrefix + '/_slds/images/einstein-headers/einstein-figure.svg?cache=c929d5fa'}"/>
+                </div>
+            </div>
+            
+        </div>
+        <div class="slds-size_1-of-1">
+            <div class="slds-is-relative bottom-card slds-p-horizontal_medium slds-grid slds-wrap">
+                
+                <div class="slds-size_1-of-1">
+                    <div class="slds-clearfix">
+                        <!-- prediction value and title -->
+                        <div class="slds-float_left">
+                            <div class="factor-inline">
+                                <div class="prediction-value">
+                                    {! v.data.predictionValue }%
+                                </div>
+                                <div class="prediction-title">
+                                    &nbsp;{! v.data.predictionTitle }
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- vs last change -->
+                        <div class="slds-float_right ">
+                            <div class="{! lessThan(v.data.vsLastChange, 0) ? 'factor-inline factor-value_red' : 'factor-inline factor-value_green' }">
+                                <div class="lastChangeIcon">
+                                    <aura:if isTrue="{! lessThan(v.data.vsLastChange, 0) }">
+                                        <lightning:dynamicIcon type="trend" option="down" alternativeText="Trending down"/>
+                                        <aura:set attribute="else">
+                                            <lightning:dynamicIcon type="trend" option="up" alternativeText="Trending up"/>
+                                        </aura:set>
+                                    </aura:if>
+                                </div>
+                                <div class="wrapper slds-text-align_left">
+                                    &nbsp;{! v.data.vsLastChange }%
+                                </div>
+                                <br/>
+                                <div class="wrapper">
+                                    vs. last change
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+                
+                <!-- Top Predictors -->
+                <div class="slds-size_1-of-1">
+                    <div class="factor-wrapper ">
+                        <h3 class="">
+                            <b>Top Predictors</b>
+                        </h3>
+                        <aura:iteration items="{! v.data.factors }" var="factor">
+                            
+                            <aura:if isTrue="{! factor.factorValue }">
+                                
+                                <div class="factor-inline">
+                                    <div class="factor-icon">
+                                        <aura:if isTrue="{! lessThan(factor.factorValue, 0) }">
+                                            <span style="position: relative; left: 4px;"><lightning:dynamicIcon type="trend" option="down" alternativeText="Trending down"/></span>
+                                            <aura:set attribute="else">
+                                                <lightning:dynamicIcon type="trend" option="up" alternativeText="Trending up"/>
+                                            </aura:set>
+                                        </aura:if>
+                                    </div>
+                                    
+                                    <div class="{! lessThan(factor.factorValue, 0) ? 'factor-value factor-value_red' : 'factor-value factor-value_green' }">
+                                        
+                                        <aura:if isTrue="{! lessThan(factor.factorValue, 0) }">
+                                            &nbsp;{! factor.factorValue }&nbsp;%&nbsp;
+                                            <aura:set attribute="else">
+                                                &nbsp;&nbsp;{! factor.factorValue }&nbsp;%&nbsp;
+                                            </aura:set>
+                                        </aura:if>
+                                    </div> 
+                                    
+                                    <div class="factor-description">
+                                        <lightning:formattedRichText value="{! factor.factorDescription}"/>
+                                    </div>
+                                </div>
+                            </aura:if>
+                            
+                        </aura:iteration>
+                    </div>
+                </div>
+                
+                <!-- How to Improve This -->
+                <div class="slds-size_1-of-1 slds-p-top_small">
+                    <div class="factor-wrapper ">
+                        <h3 class="">
+                            <b>How To Improve This</b>
+                        </h3>
+                        <aura:iteration items="{! v.data.howToImprove }" var="factor">
+                            
+                            <aura:if isTrue="{! factor.factorValue }">
+                                
+                                <div class="factor-inline">
+                                    <div class="factor-icon">
+                                        <aura:if isTrue="{! lessThan(factor.factorValue, 0) }">
+                                            <span style="position: relative; left: 4px;"><lightning:dynamicIcon type="trend" option="down" alternativeText="Trending down"/></span>
+                                            <aura:set attribute="else">
+                                                <lightning:dynamicIcon type="trend" option="up" alternativeText="Trending up"/>
+                                            </aura:set>
+                                        </aura:if>
+                                    </div>
+                                    
+                                    <div class="{! lessThan(factor.factorValue, 0) ? 'factor-value factor-value_red' : 'factor-value factor-value_green' }">
+                                        
+                                        <aura:if isTrue="{! lessThan(factor.factorValue, 0) }">
+                                            &nbsp;{! factor.factorValue }&nbsp;%&nbsp;
+                                            <aura:set attribute="else">
+                                                &nbsp;&nbsp;{! factor.factorValue }&nbsp;%&nbsp;
+                                            </aura:set>
+                                        </aura:if>
+                                    </div> 
+                                    
+                                    <div class="factor-description">
+                                        <lightning:formattedRichText value="{! factor.factorDescription}"/>
+                                    </div>
+                                </div>
+                            </aura:if>
+                            
+                        </aura:iteration>
+                    </div>
+                </div>
+                
+                <!-- Suggested Badges -->
+                <div class="slds-size_1-of-1">
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</aura:component>

@@ -1,0 +1,17 @@
+<design:component>
+    <design:attribute name="firstName" label="Customer First Name"/>
+    <design:attribute name="lastName" label="Customer Last Name"/>
+    <design:attribute name="profilePic" label="Customer Profile Picture"/>
+    <design:attribute name="custHandle" label="Customer Screen Name (No @ Required)"/>
+    <design:attribute name="compHandle" label="Company Screen Name (No @ Required)"/>
+    <design:attribute name="custTweet1" label="Customer's First Tweet"/>
+    <design:attribute name="custTweet1Local" label="Customer First Tweet Location"/>
+    <design:attribute name="custTweet1Date" label="Customer's First Tweet Date"/>
+    <design:attribute name="compProfile" label="Company's Profile Picture"/>
+    <design:attribute name="companyName" label="Company's Name"/>
+    <design:attribute name="compResponse" label="Company's First Tweet Response"/>
+    <design:attribute name="compTweet1Local" label="Company's First Tweet Location"/>
+    <design:attribute name="compTweet1Date" label="Company's First Tweet Date"/>
+    <design:attribute name="custTweet2" label="Customer's Second Tweet"/>
+    <design:attribute name="custTweet2Date" label="Customer's Second Tweet Date"/>
+</design:component>

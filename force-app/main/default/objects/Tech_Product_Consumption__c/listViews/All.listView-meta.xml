@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>All</fullName>
+    <columns>NAME</columns>
+    <columns>ExternalID__c</columns>
+    <columns>Commit__c</columns>
+    <columns>ActualQuantity__c</columns>
+    <columns>ActualRevenue__c</columns>
+    <columns>ActualRevenueNumber__c</columns>
+    <columns>PredictedQuantity__c</columns>
+    <columns>PredictedRevenue__c</columns>
+    <columns>AccountName__c</columns>
+    <columns>AccountNumber__c</columns>
+    <filterScope>Everything</filterScope>
+    <label>All Records</label>
+</ListView>

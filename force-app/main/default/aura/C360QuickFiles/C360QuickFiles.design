@@ -1,0 +1,8 @@
+<design:component >
+
+    <design:attribute name="esignature" label="Esignature Platform"/>
+    <design:attribute name="documentOne" label="Document One Name"/>
+    <design:attribute name="documentTwo" label="Document Two Name"/>
+    <design:attribute name="documentThree" label="Document Three Name"/>
+
+</design:component>

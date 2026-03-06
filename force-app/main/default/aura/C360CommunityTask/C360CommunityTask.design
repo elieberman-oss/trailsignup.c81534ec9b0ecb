@@ -1,0 +1,13 @@
+<design:component>
+    <design:attribute name="taskOne" label="Task One"/>
+    <design:attribute name="dueDateOne" label="Task One Due Date"/>
+    <design:attribute name="assignedOne" label="Task One Assigned To"/>
+
+    <design:attribute name="taskTwo" label="Task Two"/>
+    <design:attribute name="dueDateTwo" label="Task Two Due Date"/>
+    <design:attribute name="assignedTwo" label="Task Two Assigned To"/>
+
+    <design:attribute name="taskThree" label="Task Three"/>
+    <design:attribute name="dueDateThree" label="Task Three Due Date"/>
+    <design:attribute name="assignedThree" label="Task Three Assigned To"/>
+</design:component>

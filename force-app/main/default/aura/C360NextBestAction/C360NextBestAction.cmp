@@ -1,0 +1,50 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+
+    
+    <aura:attribute name="JourneyName1" type="String" default="Tent Sale"/>
+    <aura:attribute name="JourneyDesc1" type="String" default="Journey to introduce the customer to the NTO Tent Sale"/>
+    <aura:attribute name="JourneyImage1" type="String" default="https://i.imgur.com/tcQ0T4r.jpg"/>
+    
+    <aura:attribute name="JourneyName2" type="String" default="Join NTO Community"/>
+    <aura:attribute name="JourneyDesc2" type="String" default="Journey to introduce the customer to NTO Community Portal"/>
+    <aura:attribute name="JourneyImage2" type="String" default="https://i.imgur.com/afJeOsR.jpg"/>
+    
+    <aura:attribute name="JourneyName3" type="String" default="NTO Fitness Trackers"/>
+    <aura:attribute name="JourneyDesc3" type="String" default="Journey to introduce the customer to NTO Fitness Trackers."/>
+    <aura:attribute name="JourneyImage3" type="String" default="https://i.imgur.com/3Qs7qTp.jpg"/>
+    
+    
+    <lightning:card title="Recommendations" iconName="standard:omni_supervisor" variant="base">
+        <aura:set attribute="actions"></aura:set>
+        <aura:set attribute="footer">
+            <lightning:button class="slds-theme_neutral slds-size_1-of-1" variant="neutral" label="Recommend All"></lightning:button>
+        </aura:set>
+        <lightning:layout class="slds-p-around_small">
+            <lightning:layoutItem size="4">
+                <div class="slds-box"><img src="{!v.JourneyImage1}"></img>
+                    <div
+                         class="slds-p-around_x-small slds-text-align_center slds-text-heading_small">{!v.JourneyName1}</div>
+                    <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem;">{!v.JourneyDesc1}</div>
+                    <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                </div>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="4">
+                <div class="slds-box"><img src="{!v.JourneyImage2}"></img>
+                    <div
+                         class="slds-p-around_x-small slds-text-align_center slds-text-heading_small">{!v.JourneyName2}</div>
+                    <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem;">{!v.JourneyDesc2}</div>
+                    <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                </div>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="4">
+                <div class="slds-box"><img src="{!v.JourneyImage3}"></img>
+                    <div
+                         class="slds-p-around_x-small slds-text-align_center slds-text-heading_small">{!v.JourneyName3}</div>
+                    <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem;">{!v.JourneyDesc3}</div>
+                    <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                </div>
+            </lightning:layoutItem>
+        </lightning:layout>
+        
+    </lightning:card>
+</aura:component>

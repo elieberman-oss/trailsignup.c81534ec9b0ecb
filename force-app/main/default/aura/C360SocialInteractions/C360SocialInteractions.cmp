@@ -1,0 +1,137 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+	    <aura:attribute name="firstName" type="String" default="Lauren "/>
+    	<aura:attribute name="lastName" type="String" default="Bailey"/>
+    	<aura:attribute name="profilePic" type="String" default="https://i.imgur.com/rrOe3Xz.jpg"/>
+    	<aura:attribute name="custHandle" type="String" default="Funky_LB "/>
+    	<aura:attribute name="compHandle" type="String" default="ntooutfitters "/>
+    	<aura:attribute name="custTweet1" type="String" default="Will your stores be open on New Year's Day?"/>
+    	<aura:attribute name="custTweet1Local" type="String" default="Marietta, GA"/>
+    	<aura:attribute name="custTweet1Date" type="String" default="1:55pm"/>
+        <aura:attribute name="compProfile" type="String" default="https://i.imgur.com/5f4u4V3.png"/>
+    	<aura:attribute name="companyName" type="String" default="NTO Outfitters"/>
+        <aura:attribute name="compResponse" type="String" default="Thanks for tweeting at us! Our stores are open normal hours on New Year's Day! See you there!"/>
+        <aura:attribute name="compTweet1Local" type="String" default="New York, NY"/>
+        <aura:attribute name="compTweet1Date" type="String" default="2:32pm"/>
+        <aura:attribute name="custTweet2" type="String" default="{! 'I just had the best shopping experience at @' + v.compHandle + ' today! Marie is my favorite associate!'}"/>
+        <aura:attribute name="custTweet2Date" type="String" default="7:34pm"/>
+
+
+    
+
+
+    
+    <div class="slds-card slds-card_boundary">
+    <div class="slds-media slds-m-bottom_none slds-p-around_small slds-p-top_small slds-p-right_small slds-p-bottom_small slds-p-left_small slds-media_center">
+        <div class="slds-media__figure">
+            <lightning:icon iconName="standard:feedback" size="medium" variant="slds-icon-inverse"></lightning:icon>
+        </div>
+        <div class="slds-media__body">
+            <div class="slds-text-heading_medium">Social Interaction</div>
+        </div>
+        <div class="slds-media__figure slds-media__figure_reverse"></div>
+    </div>
+    <div class="slds-box slds-m-around_small slds-m-top_small slds-m-right_small slds-m-bottom_small slds-m-left_small slds-p-top_small slds-p-right_small slds-p-bottom_small slds-p-left_small">
+        <div class="slds-m-bottom_small">
+            <lightning:layout horizontalAlign="spread" verticalAlign="center">
+                <lightning:layoutItem>
+                    <div class="slds-m-bottom_xxx-small slds-text-heading_small"> {!'Twitter Conversation with ' + v.firstName + ' ' + v.lastName}</div>
+                </lightning:layoutItem>
+                <lightning:layoutItem>
+                    <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="View Social Post"></lightning:button>
+                </lightning:layoutItem>
+            </lightning:layout>
+            <div class="slds-media">
+                <div style="padding: 10px;"><lightning:avatar alternativeText="" size="large" src="{!v.profilePic}" variant="circle"></lightning:avatar>                
+                </div>
+                <div class="slds-media__body">
+                    <lightning:layout class="slds-m-bottom_xx-small">
+                        <lightning:layoutItem>
+                            <div style="font-size: 13px;">{!v.firstName + ' ' + v.lastName}</div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <div class="slds-m-left_xx-small" style="color: rgb(81, 79, 77); font-size: 0.75rem;">@{!v.custHandle}</div>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                    <div style="font-size: 13px; color:#14171a;">
+                        <span><b>@{!v.compHandle} </b>{!' ' + v.custTweet1}</span>
+                    </div>
+                    <lightning:layout class="slds-m-top_xx-small">
+                        <lightning:layoutItem>
+                            <div style="font-size: 13px;">{!v.custTweet1Local}</div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <div class="slds-m-left_xx-small" style="color: rgb(81, 79, 77); font-size: 0.75rem;">{!v.custTweet1Date}</div>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                </div>
+                <div class="slds-media__figure slds-media__figure_reverse"></div>
+            </div>
+            <div class="slds-media slds-m-top_medium">
+                <div style="padding: 10px;"><lightning:avatar alternativeText="" size="large" src="{!v.compProfile}" variant="circle"></lightning:avatar>                
+                </div>
+
+                <div class="slds-media__body">
+                    <lightning:layout class="slds-m-bottom_xx-small">
+                        <lightning:layoutItem>
+                            <div style="font-size: 13px;">{!v.companyName}</div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <div class="slds-m-left_xx-small" style="color: rgb(81, 79, 77); font-size: 0.75rem;">@{!v.compHandle}</div>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                    <div style="font-size: 13px; color:#14171a;">
+                        <span><b>@{!v.custHandle}</b> {! ' ' + v.compResponse}</span>
+                    </div>
+                    <lightning:layout class="slds-m-top_xx-small">
+                        <lightning:layoutItem>
+                            <div style="font-size: 13px;">{!v.compTweet1Local}</div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <div class="slds-m-left_xx-small" style="color: rgb(81, 79, 77); font-size: 0.75rem;">{!v.compTweet1Date}</div>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                </div>
+                <div class="slds-media__figure slds-media__figure_reverse"></div>
+            </div>
+        </div>
+    </div>
+    <div class="slds-box slds-m-around_small slds-m-top_small slds-m-right_small slds-m-bottom_small slds-m-left_small slds-p-top_small slds-p-right_small slds-p-bottom_small slds-p-left_small">
+        <div class="slds-m-bottom_small">
+            <lightning:layout horizontalAlign="spread" verticalAlign="center">
+                <lightning:layoutItem>
+                    <div class="slds-m-bottom_xxx-small slds-text-heading_small">{!'Tweet from ' + v.firstName + ' ' + v.lastName}</div>
+                </lightning:layoutItem>
+                <lightning:layoutItem>
+                    <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="View Social Post"></lightning:button>
+                </lightning:layoutItem>
+            </lightning:layout>
+            <div class="slds-media">
+                <div style="padding: 10px;"><lightning:avatar alternativeText="" size="large" src="{!v.profilePic}" variant="circle"></lightning:avatar>                
+                </div>
+                <div class="slds-media__body">
+                    <lightning:layout class="slds-m-bottom_xx-small">
+                        <lightning:layoutItem>
+                            <div style="font-size: 13px;">{!v.firstName + ' ' + v.lastName}</div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <div class="slds-m-left_xx-small" style="color: rgb(81, 79, 77); font-size: 0.75rem;">@{!v.custHandle}</div>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                    <div style="font-size: 13px; color:#14171a;">
+                       <span>{!v.custTweet2}</span>
+                    </div>
+                    <lightning:layout class="slds-m-top_xx-small">
+                        <lightning:layoutItem>
+                            <div style="font-size: 13px;">{!v.custTweet1Local}</div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <div class="slds-m-left_xx-small" style="color: rgb(81, 79, 77); font-size: 0.75rem;">{!v.custTweet2Date}</div>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                </div>
+                <div class="slds-media__figure slds-media__figure_reverse"></div>
+            </div>
+        </div>
+        </div>
+</div>
+</aura:component>

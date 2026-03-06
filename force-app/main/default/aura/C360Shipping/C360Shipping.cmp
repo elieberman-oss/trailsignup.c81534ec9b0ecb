@@ -1,0 +1,33 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+    <aura:attribute name="SectionTitle" type="String" default="Shipping Updates"/>
+    <aura:attribute name="DeliveryDate" type="String" default="Monday"/>
+    <aura:attribute name="PackageStatus" type="String" default="Package is currently in transit."/>
+    <aura:attribute name="ShippingPartner" type="String" default="https://i.pinimg.com/originals/0f/48/0f/0f4Ho000000bouH8307a91d9a383f02e.jpg"/>
+    <aura:attribute name="Percentage" type="String" default="75"/>
+
+
+
+<div class="slds-card slds-card_boundary">
+    <div>
+        <div class="slds-media slds-p-around_small slds-p-top_small slds-p-right_small slds-p-bottom_small slds-p-left_small slds-border_bottom">
+            <div class="slds-media__figure">
+                <lightning:icon iconName="standard:shipment" size="slds-icon_medium" variant="inverse"></lightning:icon>
+            </div>
+            <div class="slds-media__body">
+                <div class="slds-text-title slds-text-color_default" contenteditable="false">{!v.SectionTitle}</div>
+                <div class="slds-m-bottom_none slds-p-around_none slds-p-top_none slds-p-right_none slds-p-bottom_none slds-p-left_none slds-text-align_left slds-text-heading_small" contenteditable="false">Scheduled Delivery Date: {!v.DeliveryDate}</div>
+            </div>
+            <div class="slds-media__figure slds-media__figure_reverse"></div>
+        </div>
+    </div>
+    <div  class="slds-p-around_small slds-p-top_small slds-p-right_small slds-p-bottom_small slds-p-left_small">
+        <lightning:progressBar class="slds-m-top_small slds-m-right_none slds-m-bottom_small slds-m-left_none slds-p-around_none slds-p-top_none slds-p-right_small slds-p-bottom_none slds-p-left_none" variant="circular" value="{!v.Percentage}" size="medium"></lightning:progressBar>
+        <lightning:layout  class="slds-p-around_none slds-p-top_none slds-p-right_none slds-p-bottom_none slds-p-left_none" horizontalAlign="spread">
+            <div  class="slds-m-bottom_none slds-p-around_none slds-p-top_none slds-p-right_none slds-p-bottom_none slds-p-left_none" style="font-size: 0.8125rem; margin-top:10px;">
+                <p>{!v.PackageStatus} </p>
+            </div><a style="margin-top:10px;" target="_blank" class="slds-m-right_none slds-text-link" href="">View Tracking Online</a></lightning:layout>
+        <lightning:layout class="slds-p-around_none slds-p-top_none slds-p-right_none slds-p-bottom_none slds-p-left_none" horizontalAlign="spread"><img src="{!v.ShippingPartner}" width="100"></img>
+        </lightning:layout>
+    </div>
+</div>
+</aura:component>

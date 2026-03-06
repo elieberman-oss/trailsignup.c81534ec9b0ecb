@@ -1,0 +1,73 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+
+    
+    <aura:attribute name="JourneyDesc1" type="String" default="Flannel is still perfect."/>
+    <aura:attribute name="JourneyImage1" type="String" default="https://images.unsplash.com/photo-1482444279085-ff5edf603d79"/>
+    
+    <aura:attribute name="JourneyDesc2" type="String" default="Extreme Social Distancing"/>
+    <aura:attribute name="JourneyImage2" type="String" default="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4"/>
+    
+    <aura:attribute name="JourneyDesc3" type="String" default="Know Exactly Where You're Going"/>
+    <aura:attribute name="JourneyImage3" type="String" default="https://images.unsplash.com/photo-1583504103542-148f90c669fe"/>
+    
+    
+    <lightning:card title="Social Media Likes" iconName="custom:custom1" variant="base">
+       <aura:set attribute="actions"></aura:set>
+        <lightning:layout class="slds-p-around_small">
+            <lightning:layoutItem size="4">
+                <div class="slds-box"><img src="{!v.JourneyImage1}"></img>
+                    <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem; padding-top:10px">{!v.JourneyDesc1}</div>
+                    <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                </div>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="4">
+                <div class="slds-box"><img src="{!v.JourneyImage2}"></img>
+                    <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem; padding-top:10px">{!v.JourneyDesc2}</div>
+                    <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                </div>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="4">
+                <div class="slds-box"><img src="{!v.JourneyImage3}"></img>
+                    <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem; padding-top:10px">{!v.JourneyDesc3}</div>
+                    <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                </div>
+            </lightning:layoutItem>
+        </lightning:layout>
+        <aura:if isTrue="{!or(v.JourneyName4, v.JourneyName4, v.JourneyName4)}">
+            <lightning:layout class="slds-p-around_small">
+                <aura:if isTrue="{!v.JourneyName4}">
+                    <lightning:layoutItem size="4">
+                        <div class="slds-box"><img src="{!v.JourneyImage4}"></img>
+                            <div
+                                 class="slds-p-around_x-small slds-text-align_center slds-text-heading_small">{!v.JourneyName4}</div>
+                            <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem;">{!v.JourneyDesc4}</div>
+                            <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                        </div>
+                    </lightning:layoutItem>
+                </aura:if>
+                <aura:if isTrue="{!v.JourneyName5}">
+                    
+                    <lightning:layoutItem size="4">
+                        <div class="slds-box"><img src="{!v.JourneyImage5}"></img>
+                            <div
+                                 class="slds-p-around_x-small slds-text-align_center slds-text-heading_small">{!v.JourneyName5}</div>
+                            <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem;">{!v.JourneyDesc5}</div>
+                            <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                        </div>
+                    </lightning:layoutItem>
+                </aura:if>
+                <aura:if isTrue="{!v.JourneyName6}">
+                    
+                    <lightning:layoutItem size="4">
+                        <div class="slds-box"><img src="{!v.JourneyImage6}"></img>
+                            <div
+                                 class="slds-p-around_x-small slds-text-align_center slds-text-heading_small">{!v.JourneyName6}</div>
+                            <div class="slds-m-bottom_x-small slds-text-align_center" style="font-size: 0.8125rem;">{!v.JourneyDesc6}</div>
+                            <lightning:button class="slds-theme_brand slds-size_1-of-1" variant="brand" label="Recommend to Customer"></lightning:button>
+                        </div>
+                    </lightning:layoutItem>
+                </aura:if>
+            </lightning:layout>
+        </aura:if>
+    </lightning:card>
+</aura:component>

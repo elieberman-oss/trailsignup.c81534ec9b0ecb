@@ -1,0 +1,21 @@
+<template>
+    <div class="slds-card wrapper">
+        <section class="header-section">
+            <lightning-icon icon-name="standard:feed" alternative-text="Insight" title="Insight" class="header-icon"></lightning-icon>
+            <h1>{title}</h1>
+        </section>
+        <div class="value-section">
+            <template for:each={lines} for:item="line" for:index="idx">
+                <div key={line.key}>
+                    <div class="value-row">
+                        <div>
+                            <img src={line.Icon} class="category-icon"/>
+                            <p>{line.Label}</p>
+                        </div>
+                        <div>{line.Value}</div>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </div>
+</template>

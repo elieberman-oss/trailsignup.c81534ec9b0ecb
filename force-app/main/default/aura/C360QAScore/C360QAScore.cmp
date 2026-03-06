@@ -1,0 +1,95 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,forceCommunity:availableForAllPageTypes" access="global" >
+
+<aura:attribute name="title"  type="String" default="Engagement Score"/>
+
+<aura:attribute name="averageOne"  type="String" default="SAP Agreement Current"/>
+<aura:attribute name="averageOneScore"  type="String" default="3"/>
+
+<aura:attribute name="averageTwo"  type="String" default="Active in Franchise Portal"/>
+<aura:attribute name="averageTwoScore"  type="String" default="2"/>
+
+<aura:attribute name="averageThree"  type="String" default="Positive Customer Feedback"/>
+<aura:attribute name="averageThreeScore"  type="String" default="1"/>
+
+<aura:attribute name="averageFour"  type="String" default="Positive Employee Feedback"/>
+<aura:attribute name="averageFourScore"  type="String" default="1"/>
+
+<aura:attribute name="averageFive"  type="String" default="Overdue on Tasks"/>
+<aura:attribute name="averageFiveScore"  type="String" default="-1"/>
+
+
+
+
+    <lightning:card class="slds-theme_shade" title="{!v.title}" iconName="standard:contract" variant="base">
+    <aura:set attribute="actions">
+        <lightning:buttonIcon alternativeText="" iconClass="" variant="border-filled" type="button" iconName="utility:rotate" size="medium"></lightning:buttonIcon>
+    </aura:set>
+    <div class="slds-card__body_inner">
+        <lightning:tabset variant="scoped">
+            <lightning:tab id="-L0zT6UEw4_gvenItYYN" label="Overall Score">
+                <div class="slds-box">
+                    <div class="slds-media slds-media_center">
+                        <div class="slds-media__figure">
+                            <div class="slds-text-heading_large" style="color: rgb(2, 128, 72);">84</div>
+                        </div>
+                        <div class="slds-media__body">
+                            <div class="slds-text-title_caps slds-text-color_default">Average Score</div>
+                        </div>
+                        <div class="slds-media__figure slds-media__figure_reverse"></div>
+                    </div>
+                </div>
+                <br></br>
+                <div class="slds-box">
+                    <div class="slds-m-bottom_x-small slds-text-heading_small">TOP FACTORS</div>
+                    <div class="slds-media slds-m-bottom_xx-small slds-media_center">
+                        <div class="slds-media__figure">
+                            <lightning:dynamicIcon type="strength" option="{!v.averageOneScore}"></lightning:dynamicIcon>
+                        </div>
+                        <div class="slds-media__body">
+                            <div style="font-size: 0.8125rem;">{!v.averageOne}</div>
+                        </div>
+                        <div class="slds-media__figure slds-media__figure_reverse"></div>
+                    </div>
+                    <div class="slds-media slds-m-bottom_xx-small slds-media_center">
+                        <div class="slds-media__figure">
+                            <lightning:dynamicIcon type="strength" option="{!v.averageTwoScore}"></lightning:dynamicIcon>
+                        </div>
+                        <div class="slds-media__body">
+                            <div style="font-size: 0.8125rem;">{!v.averageTwo}</div>
+                        </div>
+                        <div class="slds-media__figure slds-media__figure_reverse"></div>
+                    </div>
+                    <div class="slds-media slds-m-bottom_xx-small slds-media_center">
+                        <div class="slds-media__figure">
+                            <lightning:dynamicIcon type="strength" option="{!v.averageThreeScore}"></lightning:dynamicIcon>
+                        </div>
+                        <div class="slds-media__body">
+                            <div style="font-size: 0.8125rem;">{!v.averageThree}</div>
+                        </div>
+                        <div class="slds-media__figure slds-media__figure_reverse"></div>
+                    </div>
+                    <div class="slds-media slds-m-bottom_xx-small slds-media_center">
+                        <div class="slds-media__figure">
+                            <lightning:dynamicIcon type="strength" option="{!v.averageFourScore}"></lightning:dynamicIcon>
+                        </div>
+                        <div class="slds-media__body">
+                            <div style="font-size: 0.8125rem;">{!v.averageFour}</div>
+                        </div>
+                        <div class="slds-media__figure slds-media__figure_reverse"></div>
+                    </div>
+                    <div class="slds-media slds-m-bottom_xx-small slds-media_center">
+                        <div class="slds-media__figure">
+                            <lightning:dynamicIcon type="strength" option="{!v.averageFiveScore}"></lightning:dynamicIcon>
+                        </div>
+                        <div class="slds-media__body">
+                            <div style="font-size: 0.8125rem;">{!v.averageFive}</div>
+                        </div>
+                        <div class="slds-media__figure slds-media__figure_reverse"></div>
+                    </div>
+                </div>
+            </lightning:tab>
+
+        </lightning:tabset>
+    </div>
+</lightning:card>
+</aura:component>

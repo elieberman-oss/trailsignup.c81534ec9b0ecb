@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>CVDP Calculated Insights</masterLabel>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property name="title" type="String" label="Title" default="Calculated Insights"/>
+            <property name="number" type="String" label="The Number of Lines" datasource="1,2,3,4,5" default="2"/>
+            <property name="icon1" type="String" label="①Icon" datasource="Commerce, Engagement, Success, Analytics, Marketing, CDP" default="Commerce"/>
+            <property name="label1" type="String" label="①Label" default="Lifetime Value:"/>
+            <property name="value1" type="String" label="①Value" default="$24,780"/>
+            <property name="icon2" type="String" label="②Icon" datasource="Commerce, Engagement, Success, Analytics, Marketing, CDP" default="Engagement"/>
+            <property name="label2" type="String" label="②Label" default="Engagement Score:"/>
+            <property name="value2" type="String" label="②Value" default="High"/>
+            <property name="icon3" type="String" label="③Icon" datasource="Commerce, Engagement, Success, Analytics, Marketing, CDP" default="Success"/>
+            <property name="label3" type="String" label="③Label" default="Rank:"/>
+            <property name="value3" type="String" label="③Value" default="Gold"/>
+            <property name="icon4" type="String" label="④Icon" datasource="Commerce, Engagement, Success, Analytics, Marketing, CDP" default="Analytics"/>
+            <property name="label4" type="String" label="④Label" default=""/>
+            <property name="value4" type="String" label="④Value" default=""/>
+            <property name="icon5" type="String" label="⑤Icon" datasource="Commerce, Engagement, Success, Analytics, Marketing, CDP" default="Analytics"/>
+            <property name="label5" type="String" label="⑤Label" default=""/>
+            <property name="value5" type="String" label="⑤Value" default=""/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

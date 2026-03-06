@@ -1,0 +1,47 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,forceCommunity:availableForAllPageTypes" access="global" >
+    <aura:attribute name="taskOne"  type="String" default="Store Remodel Starting Soon"/>
+    <aura:attribute name="dueDateOne"  type="String" default="Today"/>
+    <aura:attribute name="assignedOne"  type="String" default="Tim Service"/>
+
+    <aura:attribute name="taskTwo"  type="String" default="2nd quarter profit and loss due"/>
+    <aura:attribute name="dueDateTwo"  type="String" default="Tomorrow"/>
+    <aura:attribute name="assignedTwo"  type="String" default="Tim Service"/>
+
+    <aura:attribute name="taskThree"  type="String" default="Yearly Business Plan"/>
+    <aura:attribute name="dueDateThree"  type="String" default="Tuesday"/>
+    <aura:attribute name="assignedThree"  type="String" default="Tim Service"/>
+
+<lightning:card title="Tasks" iconName="standard:task" variant="base">
+    <aura:set attribute="actions">
+        <lightning:button class="slds-theme_neutral slds-button_outline-brand" variant="neutral" label="New Task"></lightning:button>
+    </aura:set>
+    <lightning:layout class="slds-m-around_small slds-m-bottom_small" horizontalAlign="spread" verticalAlign="start">
+        <lightning:tile label="{!v.taskOne}">
+            <aura:set attribute="media">
+                <lightning:input type="checkbox" label=""></lightning:input>
+            </aura:set>
+            <div style="font-size: 0.8125rem;">Assigned to <a href="#">{!v.assignedOne}</a></div>
+        </lightning:tile>
+        <div class="slds-text-title slds-text-color_default">{!v.dueDateOne}</div>
+    </lightning:layout>
+    <lightning:layout class="slds-m-around_small slds-m-bottom_small" horizontalAlign="spread" verticalAlign="start">
+        <lightning:tile label="{!v.taskTwo}">
+            <aura:set attribute="media">
+                <lightning:input type="checkbox" label=""></lightning:input>
+            </aura:set>
+            <div style="font-size: 0.8125rem;">Assigned to <a href="#">{!v.assignedTwo}</a></div>
+        </lightning:tile>
+        <div class="slds-text-title slds-text-color_default">{!v.dueDateTwo}</div>
+    </lightning:layout>
+    <lightning:layout class="slds-m-around_small slds-m-bottom_small" horizontalAlign="spread" verticalAlign="start">
+        <lightning:tile label="{!v.taskThree}">
+            <aura:set attribute="media">
+                <lightning:input type="checkbox" label=""></lightning:input>
+            </aura:set>
+            <div style="font-size: 0.8125rem;">Assigned to <a href="#">{!v.assignedThree}</a></div>
+        </lightning:tile>
+        <div class="slds-text-title slds-text-color_default">{!v.dueDateThree}</div>
+    </lightning:layout>
+    
+</lightning:card>
+</aura:component>

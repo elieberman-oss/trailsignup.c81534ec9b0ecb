@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tech_Primary_Product_Interest__c</fullName>
+    <label>Primary Product Interest</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Enterprise Core</fullName>
+                <default>false</default>
+                <label>Enterprise Core</label>
+            </value>
+            <value>
+                <fullName>Disaster Recovery</fullName>
+                <default>false</default>
+                <label>Disaster Recovery</label>
+            </value>
+            <value>
+                <fullName>Real-Time Alerts</fullName>
+                <default>false</default>
+                <label>Real-Time Alerts</label>
+            </value>
+            <value>
+                <fullName>Premier Support</fullName>
+                <default>false</default>
+                <label>Premier Support</label>
+            </value>
+            <value>
+                <fullName>Data Protector</fullName>
+                <default>false</default>
+                <label>Data Protector</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

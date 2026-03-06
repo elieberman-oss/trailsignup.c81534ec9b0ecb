@@ -1,0 +1,137 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+
+<aura:attribute name="productOne"  type="String" default="Jacket Size"/>
+<aura:attribute name="productOneSize"  type="String" default="Medium"/>
+
+<aura:attribute name="productTwo"  type="String" default="Shirt Size"/>
+<aura:attribute name="productTwoSize"  type="String" default="Medium"/>
+
+<aura:attribute name="productThree"  type="String" default="Sweater Size"/>
+<aura:attribute name="productThreeSize"  type="String" default="Medium"/>
+
+<aura:attribute name="productFour"  type="String" default="Pant Size"/>
+<aura:attribute name="productFourSize"  type="String" default="6"/>
+
+<aura:attribute name="productFive"  type="String" default="Shoe Size"/>
+<aura:attribute name="productFiveSize"  type="String" default="10M"/>
+
+<aura:attribute name="productSix"  type="String" default="Hat Size"/>
+<aura:attribute name="productSixSize"  type="String" default="7 1/4"/>
+
+
+    <lightning:card class="slds-theme_default" title="Fit Profile" iconName="standard:avatar" variant="base">
+        <aura:set attribute="actions">
+            <lightning:button class="slds-theme_neutral slds-button_outline-brand" variant="neutral" label="Update Fit"></lightning:button>
+        </aura:set>
+        <aura:set attribute="footer">
+            <lightning:layout horizontalAlign="spread">
+                <lightning:layoutItem>
+                    <div style="font-size: 0.8125rem;">
+                        <p>Last Updated Date: Today</p>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem></lightning:layoutItem>
+            </lightning:layout>
+        </aura:set>
+        <div class="slds-card__body_inner">
+            <div class="slds-box">
+                <div class="slds-border_bottom">
+                    <div>
+                        <lightning:layout class="slds-m-around_small" horizontalAlign="spread">
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productOne}</p>
+                                </div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productOneSize}</p>
+                                </div>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </div>
+                <div class="slds-border_bottom">
+                    <div>
+                        <lightning:layout class="slds-m-around_small" horizontalAlign="spread">
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productTwo}</p>
+                                </div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productTwoSize}</p>
+                                </div>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </div>
+                <div class="slds-border_bottom">
+                    <div>
+                        <lightning:layout class="slds-m-around_small" horizontalAlign="spread">
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productThree}</p>
+                                </div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productThreeSize}</p>
+                                </div>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </div>
+                <div class="slds-border_bottom">
+                    <div>
+                        <lightning:layout class="slds-m-around_small" horizontalAlign="spread">
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productFour}</p>
+                                </div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productFourSize}</p>
+                                </div>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </div>
+                <div class="slds-border_bottom">
+                    <div>
+                        <lightning:layout class="slds-m-around_small" horizontalAlign="spread">
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productFive}</p>
+                                </div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productFiveSize}</p>
+                                </div>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </div>
+                <div class="slds-border_bottom">
+                    <div>
+                        <lightning:layout class="slds-m-around_small" horizontalAlign="spread">
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productSix}</p>
+                                </div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.productSixSize}</p>
+                                </div>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </lightning:card>
+</aura:component>

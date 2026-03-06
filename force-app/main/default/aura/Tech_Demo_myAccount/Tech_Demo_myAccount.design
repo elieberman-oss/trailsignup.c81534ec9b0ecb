@@ -1,0 +1,14 @@
+<design:component>
+<design:attribute name="ProdName" label="First Product Name" description="Enter Product Name" default="Welo Security Monitoring" />
+<design:attribute name="ServiceLevel" label="Service Level" description="Example: 30 Day Trial" default="30 Day Trial" />
+<design:attribute name="Header1" label="Header 1" description="Example: Up Time / Day" default="Up Time / Day" />
+<design:attribute name="Detail1" label="Detail 1" description="Example: 24 Hours" default="24 Hours" />
+<design:attribute name="Header2" label="Header 2" description="Example: Monthly Cap" default="Monthly Cap" />
+<design:attribute name="Detail2" label="Detail 2" description="Example: Unlimited" default="Unlimited" />
+<design:attribute name="ProdName2" label="Second Product Name" description="Enter Second Product Name" default="Welo Basic Support" />
+<design:attribute name="Header3" label="Header 1" description="Example: Term" default="Term" />
+<design:attribute name="Detail3" label="Detail 1" description="Example: Month-to-Month" default="Month-to-Month" />
+<design:attribute name="Header4" label="Header 2" description="Example: Quantity" default="Quantity" />
+<design:attribute name="Detail4" label="Detail 2" description="Example: 1" default="1" />
+<design:attribute name="ButtonLink" label="Button Link" description="Link you want the button to navigate to. Replace this link with a link to your B2B Commerce storefront." />    
+</design:component>

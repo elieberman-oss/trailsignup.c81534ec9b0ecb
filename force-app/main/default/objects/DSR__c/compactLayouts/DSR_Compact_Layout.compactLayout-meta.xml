@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DSR_Compact_Layout</fullName>
+    <fields>Name</fields>
+    <fields>Account__c</fields>
+    <fields>Date_Reqeusted__c</fields>
+    <fields>Resource_Type__c</fields>
+    <fields>OwnerId</fields>
+    <label>DSR Compact Layout</label>
+</CompactLayout>

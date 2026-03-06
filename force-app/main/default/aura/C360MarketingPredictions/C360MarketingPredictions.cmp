@@ -1,0 +1,61 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+	
+    <aura:attribute name="likelyhood" type="String" default="92.51"/>
+    <aura:attribute name="lastWeek" type="String" default="84.19"/>
+    <aura:attribute name="nextDays" type="String" default="7"/>
+    <aura:attribute name="audHealth" type="String" default="#0468b3"/>
+    
+    
+    
+    
+    <div class="slds-p-around_small slds-p-top_small slds-p-right_small slds-p-bottom_small slds-p-left_small slds-card slds-card_boundary">
+    <lightning:card title="Email Open Prediction" iconName="standard:email" variant="base">
+        <aura:set attribute="actions"></aura:set>
+        <div class="slds-card__body_inner">
+            <div class="slds-m-top_small slds-text-title slds-text-color_default" style="color: rgb(43, 40, 38);">Avg. Likelihood to Open</div>
+            <lightning:layout class="slds-m-bottom_medium" horizontalAlign="spread" verticalAlign="center">
+                <lightning:layoutItem>
+                    <div style="{! 'color:' + v.audHealth + ';' }" class="slds-text-heading_large">{!v.likelyhood}%</div>
+                    <div class="slds-text-title_caps slds-text-color_weak">Next {!v.nextDays} days</div>
+                </lightning:layoutItem>
+                <lightning:layoutItem>
+                    <lightning:layout verticalAlign="center">
+                        <lightning:dynamicIcon class="slds-m-right_none" type="trend" option="neutral"></lightning:dynamicIcon>
+                        <div class="slds-m-left_xx-small slds-text-heading_small" style="color: rgb(171, 173, 176);">{!v.lastWeek}%</div>
+                    </lightning:layout>
+                    <div class="slds-text-align_right slds-text-title slds-text-color_weak">vs. last week</div>
+                </lightning:layoutItem>
+            </lightning:layout>
+            <div class="slds-m-bottom_small" style="font-size: 0.8125rem;"><b>Audience Health</b></div>
+            <lightning:layout verticalAlign="center">
+                <lightning:layoutItem flexibility="grow">
+                    <div class="slds-m-right_xxx-small slds-p-around_xx-small slds-theme_shade">
+                        <div class="slds-text-align_center slds-text-title_caps slds-text-color_weak" style="color: rgb(43, 40, 38);">Poor</div>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem flexibility="grow">
+                    <div  class="slds-m-right_xxx-small slds-p-around_xx-small slds-p-top_xx-small slds-p-right_xx-small slds-p-bottom_xx-small slds-p-left_xx-small slds-theme_shade">
+                        <div class="slds-text-align_center slds-text-title_caps slds-text-color_weak" style="color: rgb(43, 40, 38);">Fair</div>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem flexibility="grow">
+                    <div class="slds-m-right_xxx-small slds-p-around_xx-small slds-p-top_xx-small slds-p-right_xx-small slds-p-bottom_xx-small slds-p-left_xx-small slds-theme_shade">
+                        <div class="slds-text-align_center slds-text-title_caps slds-text-color_weak" style="color: rgb(43, 40, 38);">Good</div>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem flexibility="grow">
+                    <div style="{! 'background-color:' + v.audHealth + ';' }" class="slds-m-right_none slds-p-around_xx-small slds-p-top_xx-small slds-p-right_xx-small slds-p-bottom_xx-small slds-p-left_xx-small slds-theme_success">
+                        <div class="slds-text-align_center slds-text-title_caps slds-text-color_weak" style="color: rgb(255, 255, 255);">Excellent</div>
+                    </div>
+                </lightning:layoutItem>
+            </lightning:layout>
+            <div class="slds-m-top_x-small" style="color: rgb(107, 109, 112); font-size: 0.8125rem;">During the next {!v.nextDays} days, your audience is more likely than average to open an email.</div>
+            <lightning:layout class="slds-m-top_small" horizontalAlign="spread">
+                <lightning:layout horizontalAlign="center" verticalAlign="center">
+                    <div class="slds-text-title slds-text-color_default">Model Confidence: </div>
+                    <lightning:dynamicIcon class="slds-m-left_none" type="strength" option="3"></lightning:dynamicIcon>
+                </lightning:layout><a href="javascript:void(0);" style="{! 'color:' + v.audHealth + ';' }" class=" slds-text-link">View Details</a></lightning:layout>
+        </div>
+    </lightning:card>
+</div>
+</aura:component>

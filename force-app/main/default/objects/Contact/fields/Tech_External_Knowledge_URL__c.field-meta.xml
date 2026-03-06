@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tech_External_Knowledge_URL__c</fullName>
+    <externalId>false</externalId>
+    <inlineHelpText>External URL to ground a public knowledge search for Agentforce and the &quot;Tech - Answer Questions with Knowledge Grounding&quot; action.  Do not include https:// in your entry.</inlineHelpText>
+    <label>External Knowledge URL</label>
+    <length>255</length>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

@@ -1,0 +1,20 @@
+<design:component>
+    <design:attribute name="productOne" label="Product One"/>
+    <design:attribute name="productOneSize" label="Product One Size"/>
+
+    <design:attribute name="productTwo" label="Product Two"/>
+    <design:attribute name="productTwoSize" label="Product Two Size"/>
+
+    <design:attribute name="productThree" label="Product Three"/>
+    <design:attribute name="productThreeSize" label="Product Three Size"/>
+
+    <design:attribute name="productFour" label="Product Four"/>
+    <design:attribute name="productFourSize" label="Product Four Size"/>
+
+    <design:attribute name="productFive" label="Product Five"/>
+    <design:attribute name="productFiveSize" label="Product Five Size"/>
+
+    <design:attribute name="productSix" label="Product Six"/>
+    <design:attribute name="productSixSize" label="Product Six Size"/>
+    
+</design:component>

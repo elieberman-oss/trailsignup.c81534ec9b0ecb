@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata" fqn="Pulse (Demoverse)">
+    <apiVersion>61.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>SDO_Pulse</masterLabel>
+    <targets>
+        <target>lightning__AppPage</target>
+        <target>lightning__HomePage</target>
+        <target>lightning__RecordPage</target>
+        <target>lightning__Tab</target>
+        <target>lightning__UtilityBar</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__HomePage,lightning__RecordPage,lightning__UtilityBar,lightning__AppPage">
+            <property name="pulseHeight" type="Integer" default="1250" label="Height" description="Should be in pixels (px)" />
+            <property name="pulseViewUrl" type="String" default="https://10ax.online.tableau.com/pulse/site/demoversesdo/" label="URL for the Pulse page" description="Copy the URL of Pulse Home Page" />
+
+            <property name="tableau_pod_url" type="String" default="https://10ax.online.tableau.com" label="Tableau Site URL" description="" />
+            <property name="tableau_site_name" type="String" default="demoversesdo" label="Tableau Site Name" description=""  />
+            
+            <property name="ts_ca_iss" type="String" default="" label="Client ID" description="To update accordingly if not using demoversesdo"  />
+            <property name="ts_ca_kid" type="String" default="" label="Secret ID" description="To update accordingly if not using demoversesdo"  />
+            <property name="ts_ca_secret" type="String" default="" label="Secret"  description="To update accordingly if not using demoversesdo" />
+            <property name="ts_ca_user_id" type="String" default="sales.cloud@p4sf.demo" label="Username" description=""  />
+
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

@@ -1,0 +1,14 @@
+<design:component>
+    <design:attribute name="JourneyName1" label="Journey Name1"/>
+    <design:attribute name="JourneyDesc1" label="Journey Desc1"/>
+    <design:attribute name="JourneyImage1" label="Journey Image1 (978x340)"/>
+    
+    <design:attribute name="JourneyName2" label="Journey Name2"/>
+    <design:attribute name="JourneyDesc2" label="Journey Desc2"/>
+    <design:attribute name="JourneyImage2" label="Journey Image2 (978x340)"/>
+    
+    <design:attribute name="JourneyName3" label="Journey Name3"/>
+    <design:attribute name="JourneyDesc3" label="Journey Desc3"/>
+    <design:attribute name="JourneyImage3" label="Journey Image3 (978x340)"/>
+
+</design:component>

@@ -1,0 +1,18 @@
+<design:component>
+		<design:attribute name="ObjectTitle" description="Object Title" label="Object Title"/>		
+		<design:attribute name="Icon" description="Using the LEX Design System and Standard Icons" label="Icon"/>
+	    <design:attribute name="Item1Image" description="Insert Image URL" label="Item 1 Image"/>
+	    <design:attribute name="Item1Name" label="Item 1 Name"/>
+	    <design:attribute name="Item1Desc" label="Item 1 Description"/>
+	    <design:attribute name="Item1Price"  label="Item 1 Price"/>
+	    <design:attribute name="Item1Size" label="Item 1 Size"/>
+        <design:attribute name="Item1Number" label="Item 1 Product Number"/>
+        
+        <design:attribute name="Item2Image" description="Insert Image URL" label="Item 1 Image"/>
+	    <design:attribute name="Item2Name" label="Item 2 Name"/>
+	    <design:attribute name="Item2Desc" label="Item 2 Description"/>
+	    <design:attribute name="Item2Price"  label="Item 2 Price"/>
+	    <design:attribute name="Item2Size" label="Item 2 Size"/>
+	    <design:attribute name="Item2Number" label="Item 2 Product Number"/>
+
+</design:component>

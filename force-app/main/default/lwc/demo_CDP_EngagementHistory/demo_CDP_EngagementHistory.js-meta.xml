@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>CVDP Engagement History</masterLabel>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property name="title" label="Title" type="String" default="Engagement History"/>
+            <property name="isTabShown" label="Display Tab" type="Boolean" default="false"/>
+            <property name="tab1Label" label="Tab 1 Label" type="String" default="Feed"/>
+            <property name="tab2Label" label="Tab 2 Label" type="String" default="Dashboard"/>
+            <property name="activityNumber" label="Number of Activities" type="String" datasource="1,2,3,4,5" default="5"/>
+            <property name="activityIcon1" label="①Activity Icon" type="String" datasource="Call,Email,Mobile,Web,Engagement" default="Call"/>
+            <property name="subject1" label="①Subject" type="String" default="Customer Support Call"/>
+            <property name="activityCategory1" label="①Activity Category" type="String" datasource="Service, Marketing, Interaction Studio, Loyalty Management, Commerce, Cloud Storage, CDP" default="Service"/>
+            <property name="contentLine1_1" label="①Activity Line 1" type="String" default="Activity: Called, Not Connected"/>
+            <property name="contentLine2_1" label="①Activity Line 2" type="String" default="In Progress | (321)987-654 | Inbound"/>
+            <property name="activityDateTime1" label="①Activity Date/Time" type="String" default="3 minutes ago"/>
+            <property name="activityIcon2" label="②Activity Icon" type="String" datasource="Call,Email,Mobile,Web,Engagement" default="Email"/>
+            <property name="subject2" label="②Subject" type="String" default="Email Engagement"/>
+            <property name="activityCategory2" label="②Activity Category" type="String" datasource="Service, Marketing, Interaction Studio, Loyalty Management, Commerce, Cloud Storage, CDP" default="Marketing"/>
+            <property name="contentLine1_2" label="②Acitivity Line 1" type="String" default="Activity: Email Delivered, Not Opened"/>
+            <property name="contentLine2_2" label="②Activity Line 2" type="String" default="Subject: Check out our new Podcast."/>
+            <property name="activityDateTime2" label="②Activity Date/Time" type="String" default="1 day ago"/>
+            <property name="activityIcon3" label="③Activity Icon" type="String" datasource="Call,Email,Mobile,Web,Engagement" default="Engagement"/>
+            <property name="subject3" label="③Subject" type="String" default="Loyalty Program Membership"/>
+            <property name="activityCategory3" label="③Activity Category" type="String" datasource="Service, Marketing, Interaction Studio, Loyalty Management, Commerce, Cloud Storage, CDP" default="Loyalty Management"/>
+            <property name="contentLine1_3" label="③Activity Line 1" type="String" default="Tier: Gold"/>
+            <property name="contentLine2_3" label="③Activity Line 2" type="String" default="Points: 1,872"/>
+            <property name="activityDateTime3" label="③Activity Date/Time" type="String" default="1 day ago"/>
+            <property name="activityIcon4" label="④ Activity Icon" type="String" datasource="Call,Email,Mobile,Web,Engagement" default="Web"/>
+            <property name="subject4" label="④Subject" type="String" default="Web Engagement"/>
+            <property name="activityCategory4" label="④Activity Category" type="String" datasource="Service, Marketing, Interaction Studio, Loyalty Management, Commerce, Cloud Storage, CDP" default="Commerce"/>
+            <property name="contentLine1_4" label="④Activity Line 1" type="String" default="Pages Visited: How to Get A Mortgage, A Step-by-Step Guide..."/>
+            <property name="contentLine2_4" label="④Activity Line 2" type="String" default=""/>
+            <property name="activityDateTime4" label="④Activity Date/Time" type="String" default="2 days ago"/>
+            <property name="activityIcon5" label="⑤Activity Icon" type="String" datasource="Call,Email,Mobile,Web,Engagement" default="Mobile"/>
+            <property name="subject5" label="⑤Subject" type="String" default="Mobile App Engagement"/>
+            <property name="activityCategory5" label="⑤Activity Category" type="String" datasource="Service, Marketing, Interaction Studio, Loyalty Management, Commerce, Cloud Storage, CDP" default="Interaction Studio"/>
+            <property name="contentLine1_5" label="⑤Activity Line 1" type="String" default="Login: 2 / day"/>
+            <property name="contentLine2_5" label="⑤Activity Line 2" type="String" default="Pages Visited: Movie(3), Present(2)"/>
+            <property name="activityDateTime5" label="⑤Activity Date/Time" type="String" default="2 weeks ago"/>
+            <property name="viewAllLabel" label="'View All' Label" type="String" default="View All"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

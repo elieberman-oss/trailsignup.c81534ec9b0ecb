@@ -1,0 +1,21 @@
+.wrapper{
+    padding:16px;
+    display:flex;
+    align-items: center;
+}
+
+.profile-image{
+    width:100px;
+    height:100px;
+    border-radius: 60px;
+    border: 3px solid #aaa;
+}
+
+.block{
+    margin-left:24px;
+}
+
+.name{
+    font-size:1.6em;
+    font-weight:bold;
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tech_My_Subscriptions</fullName>
+    <columns>ASSET.NAME</columns>
+    <columns>ASSET.PURCHASE_DATE</columns>
+    <columns>ASSET.USAGE_END_DATE</columns>
+    <columns>ASSET.INSTALL_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>ACCOUNT.NAME</field>
+        <operation>equals</operation>
+        <value>Verde</value>
+    </filters>
+    <label>My Subscriptions</label>
+</ListView>

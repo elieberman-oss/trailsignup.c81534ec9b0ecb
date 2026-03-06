@@ -1,0 +1,319 @@
+<template>
+    <div class="slack-swarm-container">
+        <!-- Main content: either the Slack conversation or the configuration panel -->
+        <template if:false={showConfigPanel}>
+            <!-- SLACK CONVERSATION VIEW -->
+            <!-- Slack header with title and dropdown -->
+            <div class="slack-header">
+                <div class="header-top">
+                    <div class="slack-title">
+                        <lightning-icon icon-name="standard:slack_conversations" size="small"></lightning-icon>
+                        <span>Slack Conversations</span>
+                    </div>
+                    
+                    <!-- Settings Menu moved to top right -->
+                    <div class="settings-container">
+                        <div class="settings-trigger">
+                            <lightning-button-icon 
+                                icon-name="utility:settings" 
+                                variant="border-filled" 
+                                size="medium"
+                                onclick={toggleSettingsMenu}
+                                title="Settings"
+                            ></lightning-button-icon>
+                        </div>
+                        
+                        <template if:true={showSettingsMenu}>
+                            <div class="settings-dropdown">
+                                <div class="settings-menu-item" onclick={handleToggleAutoplay}>
+                                    {toggleButtonLabel}
+                                </div>
+                                <div class="settings-menu-item" onclick={handleReset}>
+                                    Reset
+                                </div>
+                                <div class="settings-menu-item" onclick={handleToggleConfig}>
+                                    Configure Messages
+                                </div>
+                            </div>
+                        </template>
+                    </div>
+                </div>
+                
+                <div class="swarm-record">
+                    <span>Swarm Record</span>
+                    <lightning-icon icon-name="utility:info" size="xx-small"></lightning-icon>
+                </div>
+                
+                <div class="swarm-selector">
+                    <lightning-combobox 
+                        label="Swarm For Case"
+                        value={caseNumber}
+                        placeholder="Swarm For Case"
+                        options={swarmOptions}
+                        variant="label-hidden"
+                    ></lightning-combobox>
+                    <lightning-button-icon 
+                        icon-name="utility:refresh" 
+                        size="small"
+                        alternative-text="Refresh"
+                    ></lightning-button-icon>
+                </div>
+            </div>
+            
+            <!-- Message container -->
+            <div class="message-container">
+                <template for:each={messages} for:item="message">
+                    <template if:true={message.isApp}>
+                        <div key={message.id} class="message app-message">
+                            <div class="avatar-container">
+                                <div class="custom-avatar" data-color={message.avatarColor}>
+                                    <span>{message.avatarInitials}</span>
+                                </div>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="speaker-name">{message.speaker}</span>
+                                    <span class="app-badge">App</span>
+                                    <span class="message-time">{message.time}</span>
+                                </div>
+                                <div class="message-text">{message.content}</div>
+                            </div>
+                        </div>
+                    </template>
+                    <template if:false={message.isApp}>
+                        <div key={message.id} class="message user-message">
+                            <div class="avatar-container">
+                                <div class="custom-avatar" data-color={message.avatarColor}>
+                                    <span>{message.avatarInitials}</span>
+                                </div>
+                            </div>
+                            <div class="message-content">
+                                <div class="message-header">
+                                    <span class="speaker-name">{message.speaker}</span>
+                                    <span class="message-time">{message.time}</span>
+                                </div>
+                                <div class="message-text">{message.content}</div>
+                            </div>
+                        </div>
+                    </template>
+                </template>
+            </div>
+            
+            <!-- Input area -->
+            <div class="input-container">
+                <div class="message-controls">
+                    <lightning-button-icon icon-name="utility:bold" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:italic" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:strikethrough" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:text_template" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:list" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:link" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:text_color" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:emoji" size="medium"></lightning-button-icon>
+                    <lightning-button-icon icon-name="utility:attach" size="medium"></lightning-button-icon>
+                </div>
+                <div class="message-input">
+                    <div class="text-input">
+                        <div class="placeholder">Message #swarm-case-{caseNumber}...</div>
+                    </div>
+                    <lightning-button-icon 
+                        icon-name="utility:send" 
+                        variant="brand" 
+                        class="send-button"
+                        title="Send Message"
+                    ></lightning-button-icon>
+                </div>
+            </div>
+            
+            <!-- Controls for the demo -->
+            <div class="demo-controls">
+                <template if:false={useAutoplay}>
+                    <lightning-button-icon 
+                        icon-name="utility:down" 
+                        onclick={handleNextMessage}
+                        class="next-message-button" 
+                        title="Show Next Message"
+                        size="large"
+                    ></lightning-button-icon>
+                </template>
+            </div>
+        </template>
+
+        <!-- CONFIGURATION PANEL VIEW -->
+        <template if:true={showConfigPanel}>
+            <div class="config-panel">
+                <div class="config-header">
+                    <h2>Configure Slack Swarm Messages</h2>
+                    <div class="config-description">
+                        Configure up to {effectiveMaxMessages} messages for your Slack Swarm conversation.
+                    </div>
+                </div>
+
+                <!-- Message list with configuration options -->
+                <div class="config-message-list">
+                    <template iterator:message={configuredMessages}>
+                        <div key={message.value.id} class="config-message-item">
+                            <div class="config-message-preview">
+                                <div class="avatar-container">
+                                    <div class="custom-avatar" data-color={message.value.avatarColor}>
+                                        <span>{message.value.avatarInitials}</span>
+                                    </div>
+                                </div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="speaker-name">{message.value.speaker}</span>
+                                        <template if:true={message.value.isApp}>
+                                            <span class="app-badge">App</span>
+                                        </template>
+                                    </div>
+                                    <div class="message-text">{message.value.content}</div>
+                                </div>
+                            </div>
+                            <div class="config-message-actions">
+                                <lightning-button-icon 
+                                    icon-name="utility:up" 
+                                    size="small" 
+                                    data-index={message.index} 
+                                    onclick={handleMoveUp}
+                                    disabled={message.first}
+                                    title="Move Up"
+                                ></lightning-button-icon>
+
+                                <lightning-button-icon 
+                                    icon-name="utility:down" 
+                                    size="small" 
+                                    data-index={message.index} 
+                                    onclick={handleMoveDown}
+                                    disabled={message.last}
+                                    title="Move Down"
+                                ></lightning-button-icon>
+
+                                <lightning-button-icon 
+                                    icon-name="utility:edit" 
+                                    size="small" 
+                                    data-index={message.index} 
+                                    onclick={handleEditMessage}
+                                    title="Edit Message"
+                                ></lightning-button-icon>
+
+                                <lightning-button-icon 
+                                    icon-name="utility:delete" 
+                                    size="small" 
+                                    data-index={message.index} 
+                                    onclick={handleDeleteMessage}
+                                    title="Delete Message"
+                                ></lightning-button-icon>
+                            </div>
+                        </div>
+                    </template>
+                </div>
+
+                <!-- Add new message button -->
+                <div class="config-actions">
+                    <lightning-button 
+                        label="Add Message" 
+                        onclick={handleAddMessage} 
+                        variant="brand"
+                        disabled={configuredMessages.length >= effectiveMaxMessages}
+                    ></lightning-button>
+                    <lightning-button 
+                        label="Reset to Default" 
+                        onclick={handleResetToDefault} 
+                        class="slds-m-left_small"
+                    ></lightning-button>
+                </div>
+
+                <!-- Footer with apply and cancel buttons -->
+                <div class="config-footer">
+                    <lightning-button 
+                        label="Cancel" 
+                        onclick={handleToggleConfig} 
+                        class="slds-m-right_small"
+                    ></lightning-button>
+                    <lightning-button 
+                        label="Apply Configuration" 
+                        onclick={handleApplyConfig} 
+                        variant="brand"
+                    ></lightning-button>
+                </div>
+            </div>
+        </template>
+
+        <!-- Modal for editing messages -->
+        <template if:true={showEditModal}>
+            <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open">
+                <div class="slds-modal__container">
+                    <header class="slds-modal__header">
+                        <h2 class="slds-text-heading_medium">{modalTitle}</h2>
+                        <lightning-button-icon 
+                            class="slds-modal__close" 
+                            icon-name="utility:close" 
+                            onclick={handleCancelEdit}
+                            title="Close"
+                        ></lightning-button-icon>
+                    </header>
+                    <div class="slds-modal__content slds-p-around_medium">
+                        <lightning-input 
+                            label="Speaker Name" 
+                            name="speaker" 
+                            value={currentMessageConfig.speaker} 
+                            onchange={handleFormChange}
+                            required
+                        ></lightning-input>
+                        
+                        <div class="slds-form-element slds-m-top_small">
+                            <lightning-input 
+                                type="checkbox" 
+                                label="Is App Message" 
+                                name="isApp" 
+                                checked={currentMessageConfig.isApp} 
+                                onchange={handleFormChange}
+                            ></lightning-input>
+                        </div>
+                        
+                        <div class="slds-form-element slds-m-top_medium">
+                            <label class="slds-form-element__label">Avatar Color</label>
+                            <div class="slds-form-element__control">
+                                <div class="color-picker-container">
+                                    <div class="custom-avatar" data-color={currentMessageConfig.avatarColor}>
+                                        <span>{colorPreviewInitials}</span>
+                                    </div>
+                                    <lightning-input 
+                                        type="color" 
+                                        label="Select Color" 
+                                        name="avatarColor" 
+                                        value={currentMessageConfig.avatarColor} 
+                                        onchange={handleFormChange}
+                                        variant="label-hidden"
+                                    ></lightning-input>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <lightning-textarea 
+                            label="Message Content" 
+                            name="content" 
+                            value={currentMessageConfig.content} 
+                            onchange={handleFormChange}
+                            class="slds-m-top_small"
+                            required
+                        ></lightning-textarea>
+                    </div>
+                    <footer class="slds-modal__footer">
+                        <lightning-button 
+                            label="Cancel" 
+                            onclick={handleCancelEdit} 
+                            class="slds-m-right_small"
+                        ></lightning-button>
+                        <lightning-button 
+                            label="Save" 
+                            onclick={handleSaveMessage} 
+                            variant="brand"
+                        ></lightning-button>
+                    </footer>
+                </div>
+            </section>
+            <div class="slds-backdrop slds-backdrop_open"></div>
+        </template>
+    </div>
+</template>

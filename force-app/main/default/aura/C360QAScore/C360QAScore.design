@@ -1,0 +1,16 @@
+<design:component>
+    <design:attribute name="averageOne" label="Average One Item"/>
+    <design:attribute name="averageOneScore" label="Average One Item Score"/>
+
+    <design:attribute name="averageTwo" label="Average Two Item"/>
+    <design:attribute name="averageTwoScore" label="Average Two Item Score"/>
+
+    <design:attribute name="averageThree" label="Average Three Item"/>
+    <design:attribute name="averageThreeScore" label="Average Three Item Score"/>
+
+    <design:attribute name="averageFour" label="Average Four Item"/>
+    <design:attribute name="averageFourScore" label="Average Four Item Score"/>
+
+    <design:attribute name="averageFive" label="Average Five Item"/>
+    <design:attribute name="averageFiveScore" label="Average Five Item Score"/>
+</design:component>

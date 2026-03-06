@@ -1,0 +1,7 @@
+<design:component>
+    <design:attribute name="likelyhood" label="Likelyhood to Open Email"/>
+    <design:attribute name="lastWeek" label="Compared To Last Week"/>
+    <design:attribute name="nextDays" label="Day Comparisons"/>
+    <design:attribute name="audHealth" label="Audience Health Background Color"/>
+    
+</design:component>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Tech Success Onboarding</masterLabel>
+    <description>CSM Customer Onboarding component for Tech IDO</description>
+    <targets>
+      <target>lightningCommunity__Page</target>
+      <target>lightningCommunity__Default</target>
+    </targets>
+		<targetConfigs>
+      <targetConfig targets="lightningCommunity__Default">
+          <property name="trainingDueDate" type="String" label="Due date for Training" default="01/01/2023" placeholder="01/01/2023" description=" Ex: 01/01/2023"></property>
+          <property name="subHeader1" type="String" default="Initial Setup" label="Subheading 1"></property>
+          <property name="sh1Task1" type="String" default="Update profile" label="First task for subheading 1"></property>
+          <property name="sh1DueDate1" type="String" label="Due date for task 1, subheading 1" default="01/01/2023" placeholder="01/01/2023" description=" Ex: 01/01/2023"></property>
+          <property name="subHeader2" type="String" default="Milestones and Exercises" label="Subheading 2" placeholder="Milestones and Exercises"></property>
+          <property name="sh2Task1" type="String" default="Join product community groups" label="First task for subheading 2"></property>
+          <property name="sh2DueDate1" type="String" label="Due date for task 1, subheading 2" default="01/01/2023" description=" Ex: 01/01/2023"></property>
+          <property name="sh2Task2" type="String" default="Review communication preferences" label="Second task for subheading 2"></property>
+          <property name="sh2DueDate2" type="String" label="Due date for task 2, subheading 2" default="01/01/2023" description=" Ex: 01/01/2023"></property>
+          <property name="sh2Task3" type="String" default="Getting Started" label="Third task for subheading 2"></property>
+          <property name="sh2DueDate3" type="String" label="Due date for task 3, subheading 2" default="01/01/2023" description=" Ex: 01/01/2023"></property>
+          <property name="sh2Task4" type="String" default="Security Training" label="Fourth task for subheading 2"></property>
+          <property name="sh2DueDate4" type="String" label="Due date for task 4, subheading 2" default="01/01/2023" description=" Ex: 01/01/2023"></property>
+          <property name="recordId" type="String" label="Record ID" description="The value should be {!recordId}."></property>
+      </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

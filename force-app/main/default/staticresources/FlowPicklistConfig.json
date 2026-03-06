@@ -1,0 +1,24 @@
+[ {
+  "picklistValues" : [ {
+    "useIcon" : "true",
+    "optionValue" : "Cloud Specialist",
+    "optionLabel" : "Cloud Specialist",
+    "imageUrl" : "https://www.lightningdesignsystem.com/assets/images/logo.svg",
+    "iconName" : "utility:salesforce1",
+    "description" : ""
+  }, {
+    "useIcon" : "true",
+    "optionValue" : "Business Value",
+    "optionLabel" : "Business Value",
+    "imageUrl" : "https://www.lightningdesignsystem.com/assets/images/logo.svg",
+    "iconName" : "utility:moneybag"
+  }, {
+    "useIcon" : "true",
+    "optionValue" : "Security Guru",
+    "optionLabel" : "Security Guru",
+    "imageUrl" : "https://www.lightningdesignsystem.com/assets/images/logo.svg",
+    "iconName" : "utility:lock"
+  } ],
+  "objectName" : "DSR__c",
+  "fieldName" : "Resource_Type__c"
+} ]

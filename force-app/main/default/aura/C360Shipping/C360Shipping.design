@@ -1,0 +1,6 @@
+<design:component >
+    <design:attribute name="SectionTitle" label="Component Title"/>
+    <design:attribute name="DeliveryDate" label="Delivery Date"/>
+    <design:attribute name="PackageStatus" label="Package Status"/>
+    <design:attribute name="Percentage" label="Percentage Complete"/>
+</design:component>

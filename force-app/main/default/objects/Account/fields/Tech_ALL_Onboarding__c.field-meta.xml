@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tech_ALL_Onboarding__c</fullName>
+    <defaultValue>false</defaultValue>
+    <description>Determines if the account is on the onboarding path in the partner experience site.</description>
+    <label>Onboarding</label>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackHistory>false</trackHistory>
+    <type>Checkbox</type>
+</CustomField>

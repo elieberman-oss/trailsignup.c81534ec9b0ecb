@@ -1,0 +1,75 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,forceCommunity:availableForAllPageTypes" access="global" >
+
+    <aura:attribute name="esignature"  type="String" default="Docusign"/>
+    <aura:attribute name="documentOne"  type="String" default="Form 100"/>
+    <aura:attribute name="documentTwo"  type="String" default="Incident Report"/>
+    <aura:attribute name="documentThree"  type="String" default="Franchise Application"/>
+
+
+    <lightning:card title="Quick Files" iconName="standard:contract" variant="base">
+    <aura:set attribute="actions">
+        <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="Request A Document"></lightning:button>
+    </aura:set>
+    <aura:set attribute="footer"><a target="_blank" class="slds-text-link" href="">View All</a></aura:set>
+    <div class="slds-card__body_inner">
+        <lightning:input class="slds-m-bottom_small" label="Input label" placeholder="{!'Find ' + v.esignature +' Contract'}" type="text" variant="label-hidden"></lightning:input>
+        <ul class="slds-list_vertical-space-medium">
+            <li class="slds-item">
+                <lightning:layout horizontalAlign="spread" verticalAlign="center">
+                    <lightning:layoutItem>
+                        <div class="slds-media slds-media_center">
+                            <div class="slds-media__figure">
+                                <lightning:icon iconName="doctype:box_notes" size="small" variant="inverse"></lightning:icon>
+                            </div>
+                            <div class="slds-media__body">
+                                <div class="slds-text-link" style="font-size: 0.8125rem;">{!v.documentOne}</div>
+                            </div>
+                            <div class="slds-media__figure slds-media__figure_reverse"></div>
+                        </div>
+                    </lightning:layoutItem>
+                    <lightning:layoutItem>
+                        <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="Download"></lightning:button>
+                    </lightning:layoutItem>
+                </lightning:layout>
+            </li>
+            <li class="slds-item">
+                <lightning:layout horizontalAlign="spread" verticalAlign="center">
+                    <lightning:layoutItem>
+                        <div class="slds-media slds-media_center">
+                            <div class="slds-media__figure">
+                                <lightning:icon iconName="doctype:box_notes" size="small" variant="inverse"></lightning:icon>
+                            </div>
+                            <div class="slds-media__body">
+                                <div class="slds-text-link" style="font-size: 0.8125rem;">{!v.documentTwo}</div>
+                            </div>
+                            <div class="slds-media__figure slds-media__figure_reverse"></div>
+                        </div>
+                    </lightning:layoutItem>
+                    <lightning:layoutItem>
+                        <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="Download"></lightning:button>
+                    </lightning:layoutItem>
+                </lightning:layout>
+            </li>
+            <li class="slds-item">
+                <lightning:layout horizontalAlign="spread" verticalAlign="center">
+                    <lightning:layoutItem>
+                        <div class="slds-media slds-media_center">
+                            <div class="slds-media__figure">
+                                <lightning:icon iconName="doctype:pdf" size="small" variant="inverse"></lightning:icon>
+                            </div>
+                            <div class="slds-media__body">
+                                <div class="slds-text-link" style="font-size: 0.8125rem;">{!v.documentThree}</div>
+                            </div>
+                            <div class="slds-media__figure slds-media__figure_reverse"></div>
+                        </div>
+                    </lightning:layoutItem>
+                    <lightning:layoutItem>
+                                               <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="Download"></lightning:button>
+
+                    </lightning:layoutItem>
+                </lightning:layout>
+            </li>
+        </ul>
+    </div>
+</lightning:card>
+</aura:component>

@@ -1,0 +1,194 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global">
+    <aura:attribute name="metricHex" type="String" default="#0468B3"/>
+    <aura:attribute name="custVisits" type="String" default="Customer Visits"/>
+    <aura:attribute name="custVisitsValue" type="String" default="6"/>
+    <aura:attribute name="avgCustSpend" type="String" default="Average Customer Spend"/>
+    <aura:attribute name="avgCustSpendValue" type="String" default="$125.83"/>    
+    <aura:attribute name="prefStore" type="String" default="Preferred Store"/>
+    <aura:attribute name="prefStoreValue" type="String" default="NTO Atlanta"/>
+    
+    
+    
+    <aura:attribute name="orderType" type="String" default="In-Store Orders"/>
+    <aura:attribute name="orderType2" type="String" default="Online Orders"/>
+
+    
+    <aura:attribute name="StoreName1" Type="String"  default="NTO Atlanta"/>
+    <aura:attribute name="DateOfPurchase1" Type="String" default="Jan. 18, 2023"/>
+    <aura:attribute name="Price1" Type="String" default="193.83"/>
+    <aura:attribute name="Logo1" Type="String" default="https://i.imgur.com/5f4u4V3.png"/> 
+    
+    <aura:attribute name="StoreName2" Type="String" default="NTO Charlotte"/>
+    <aura:attribute name="DateOfPurchase2" Type="String" default="Nov. 13, 2022"/>
+    <aura:attribute name="Price2" Type="String" default="68.12"/>
+    <aura:attribute name="Logo2" Type="String" default="https://i.imgur.com/5f4u4V3.png"/>
+    
+    <aura:attribute name="StoreName3" Type="String" default="Alpine Nashville"/>
+    <aura:attribute name="DateOfPurchase3" Type="String" default="Nov. 1, 2022"/>
+    <aura:attribute name="Price3" Type="String" default="22.26"/>
+    <aura:attribute name="Logo3" Type="String" default="https://i.imgur.com/nTYPYET.png"/>
+    
+    <aura:attribute name="StoreName4" Type="String" default="NTO Atlanta"/>
+    <aura:attribute name="DateOfPurchase4" Type="String" default="Oct. 12, 2022"/>
+    <aura:attribute name="Price4" Type="String" default="98.71"/>
+    <aura:attribute name="Logo4" Type="String" default="https://i.imgur.com/5f4u4V3.png"/>
+    
+    <aura:attribute name="StoreName5" Type="String" default="NTO Online"/>
+    <aura:attribute name="DateOfPurchase5" Type="String" default="May 12, 2023"/>
+    <aura:attribute name="Price5" Type="String" default="258.71"/>
+    <aura:attribute name="Logo5" Type="String" default="https://i.imgur.com/5f4u4V3.png"/>
+    
+    <aura:attribute name="StoreName6" Type="String" default="Alpine Online"/>
+    <aura:attribute name="DateOfPurchase6" Type="String" default="March 12, 2023"/>
+    <aura:attribute name="Price6" Type="String" default="22.05"/>
+    <aura:attribute name="Logo6" Type="String" default="https://i.imgur.com/nTYPYET.png"/>
+    
+    <aura:attribute name="StoreName7" Type="String" default=""/>
+    <aura:attribute name="DateOfPurchase7" Type="String" default=""/>
+    <aura:attribute name="Price7" Type="String" default=""/>
+    <aura:attribute name="Logo7" Type="String" default=""/>
+    
+    <aura:attribute name="StoreName8" Type="String" default=""/>
+    <aura:attribute name="DateOfPurchase8" Type="String" default=""/>
+    <aura:attribute name="Price8" Type="String" default=""/>
+    <aura:attribute name="Logo8" Type="String" default=""/>
+    
+    
+    
+    
+    
+    
+    <lightning:layout class="slds-container_center">
+        <lightning:layoutItem size="4">
+            <div class="slds-box slds-m-around_small numbers_box">
+                <div class="publix_numbers slds-align_absolute-center slds-text-heading_large" style="{! 'color:' + v.metricHex + ';' }" >{!v.custVisitsValue}</div>
+                <div class="slds-align_absolute-center" style="font-size: 1rem;">{!v.custVisits}</div>
+            </div>
+        </lightning:layoutItem>
+        <lightning:layoutItem size="4">
+            <div class="slds-box slds-m-around_small numbers_box">
+                <div class="publix_numbers slds-align_absolute-center slds-text-heading_large" style="{! 'color:' + v.metricHex + ';' }" >{!v.avgCustSpendValue}</div>
+                <div class="slds-align_absolute-center" style="font-size: 1rem;">{!v.avgCustSpend}</div>
+            </div>
+        </lightning:layoutItem>
+        <lightning:layoutItem size="4">
+            <div class="slds-box slds-m-around_small numbers_box">
+                <div class="publix_numbers slds-align_absolute-center slds-text-heading_large" style="{! 'color:' + v.metricHex + ';' }" >{!v.prefStoreValue}</div>
+                <div class="slds-align_absolute-center" style="font-size: 1rem;">{!v.prefStore}</div>
+            </div>
+        </lightning:layoutItem>
+    </lightning:layout>
+    <lightning:card title="Recent Purchases" iconName="utility:shopping_bag" variant="base">
+        <aura:set attribute="actions"></aura:set>
+        <aura:set attribute="footer">
+            <div class="slds-m-bottom_small slds-text-align_left slds-text-title_caps slds-text-color_default">{!v.orderType}</div>
+            <lightning:layout class="slds-container_center">
+                <lightning:layoutItem size="3">
+                    <div class="slds-box slds-m-around_small">
+                        <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName1}<br/>{!v.DateOfPurchase1}</div>
+                        <lightning:layout class="slds-align_absolute-center">
+                            <lightning:layoutItem size="10">
+                                <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price1}</b></div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem size="2"><img src="{!v.Logo1}"></img>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem size="3">
+                    <div class="slds-box slds-m-around_small">
+                        <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName2}<br/>{!v.DateOfPurchase2}</div>
+                        <lightning:layout class="slds-align_absolute-center">
+                            <lightning:layoutItem size="10">
+                                <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price2}</b></div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem size="2"><img src="{!v.Logo2}"></img>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem size="3">
+                    <div class="slds-box slds-m-around_small">
+                        <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName3}<br/>{!v.DateOfPurchase3}</div>
+                        <lightning:layout class="slds-align_absolute-center">
+                            <lightning:layoutItem size="10">
+                                <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price3}</b></div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem size="2"><img src="{!v.Logo3}"></img>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem size="3">
+                    <div class="slds-box slds-m-around_small">
+                        <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName4}<br/>{!v.DateOfPurchase4}</div>
+                        <lightning:layout class="slds-align_absolute-center">
+                            <lightning:layoutItem size="10">
+                                <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price4}</b></div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem size="2"><img src="{!v.Logo4}"></img>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </lightning:layoutItem>
+            </lightning:layout>
+            <div class="slds-m-bottom_small slds-text-align_left slds-text-title_caps slds-text-color_default">{!v.orderType2}</div>
+            <lightning:layout class="slds-container_center">
+                <lightning:layoutItem size="3">
+                    <div class="slds-box slds-m-around_small">
+                        <div class="slds-text-align_left" style="font-size: 0.8125rem;text-decoration: none; color: black;"><a  style="font-size: 0.8125rem;text-decoration: none; color: black;" href="https://storm-9e54f3016c41f4.lightning.force.com/lightning/r/OrderSummary/1OsHo000001ARhqKAM/view">
+                            {!v.StoreName5}<br/>{!v.DateOfPurchase5}</a></div>
+                        <lightning:layout class="slds-align_absolute-center">
+                            <lightning:layoutItem size="10">
+                                <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price5}</b></div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem size="2"><img src="{!v.Logo5}"></img>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </lightning:layoutItem>
+                <lightning:layoutItem size="3">
+                    <div class="slds-box slds-m-around_small">
+                        <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName6}<br/>{!v.DateOfPurchase6}</div>
+                        <lightning:layout class="slds-align_absolute-center">
+                            <lightning:layoutItem size="10">
+                                <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price6}</b></div>
+                            </lightning:layoutItem>
+                            <lightning:layoutItem size="2"><img src="{!v.Logo6}"></img>
+                            </lightning:layoutItem>
+                        </lightning:layout>
+                    </div>
+                </lightning:layoutItem>
+                <aura:if isTrue="{!v.StoreName7}">
+                    
+                    <lightning:layoutItem size="3">
+                        <div class="slds-box slds-m-around_small">
+                            <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName7}<br/>{!v.DateOfPurchase7}</div>
+                            <lightning:layout class="slds-align_absolute-center">
+                                <lightning:layoutItem size="10">
+                                    <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price7}</b></div>
+                                </lightning:layoutItem>
+                                <lightning:layoutItem size="2"><img src="{!v.Logo7}"></img>
+                                </lightning:layoutItem>
+                            </lightning:layout>
+                        </div>
+                    </lightning:layoutItem>
+                </aura:if>
+                <aura:if isTrue="{!v.StoreName8}">
+                    <lightning:layoutItem size="3">
+                        <div class="slds-box slds-m-around_small">
+                            <div class="slds-text-align_left" style="font-size: 0.8125rem;">{!v.StoreName8}<br/>{!v.DateOfPurchase8}</div>
+                            <lightning:layout class="slds-align_absolute-center">
+                                <lightning:layoutItem size="10">
+                                    <div class="slds-p-top_xx-small slds-text-align_left" style="font-size: 1rem;"><b>${!v.Price8}</b></div>
+                                </lightning:layoutItem>
+                                <lightning:layoutItem size="2"><img src="{!v.Logo8}"></img>
+                                </lightning:layoutItem>
+                            </lightning:layout>
+                        </div>
+                    </lightning:layoutItem>
+                </aura:if>
+            </lightning:layout>
+        </aura:set>
+    </lightning:card>
+</aura:component>

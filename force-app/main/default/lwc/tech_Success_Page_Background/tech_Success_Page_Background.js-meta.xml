@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>57.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>Tech Success Page Background</masterLabel>
+    <targets>
+      <target>lightningCommunity__Page</target>
+      <target>lightningCommunity__Default</target>
+    </targets>
+    <targetConfigs>
+      <targetConfig targets="lightningCommunity__Default">
+          <!-- <property name="pageBgUrl" type="String" label="Page Background URL" default="https://techidoapril2023.my.salesforce.com/resource/1691603341000/testBg" placeholder="https://techidoapril2023.my.salesforce.com/resource/1691603341000/testBg" description="https://myorg.my.salesforce.com/resource/"></property> -->
+          <!-- <property name="checkoutUrl" type="String" label="Checkout Page URL"></property> -->
+          <property name="bannerColor" type="String" label="Banner Background Color" description="#fff, #ffffff, rgb(0,0,0)"></property>
+          <property name="textColor" type="String" label="Banner Text Color" description="#fff, #ffffff, rgb(0,0,0)"></property>
+          <property name="bannerText" type="String" label="Banner Text" default="There are items in your cart!"></property>
+          <property name="btnText" type="String" label="Button Text" default="Checkout"></property>
+          <property name="btnColor" type="String" label="Button Background Color" description="#fff, #ffffff, rgb(0,0,0)"></property>
+          <property name="btnTextColor" type="String" label="Button Text Color" description="#fff, #ffffff, rgb(0,0,0)"></property>
+          <property name="btnColorHover" type="String" label="Button Background Color - Hover" description="#fff, #ffffff, rgb(0,0,0)"></property>
+          <property name="btnTextHover" type="String" label="Button Text Color - Hover" description="#fff, #ffffff, rgb(0,0,0)"></property>
+          <property name="bannerLink" type="String" label="Button Link" description="#fff, #ffffff, rgb(0,0,0)"></property>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

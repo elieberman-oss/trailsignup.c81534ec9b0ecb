@@ -1,0 +1,370 @@
+.slack-swarm-container {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    font-family: 'Slack-Lato', 'Lato', sans-serif;
+}
+
+/* Slack header styles */
+.slack-header {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 12px;
+    border-bottom: 1px solid #e5e5e5;
+    background-color: #fff;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.slack-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.swarm-record {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #616061;
+    font-size: 14px;
+}
+
+.swarm-selector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Message container styles */
+.message-container {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+    background-color: #f8f8f8;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.message {
+    display: flex;
+    gap: 12px;
+}
+
+/* Custom Avatar styles */
+.avatar-container {
+    display: flex;
+    align-items: flex-start;
+}
+
+.custom-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    text-transform: uppercase;
+    background-color: #706e6b; /* Default color */
+}
+
+/* Jennifer Hynes - Pink */
+.custom-avatar[data-color="#e3008c"] {
+    background-color: #e3008c;
+}
+
+/* Brendan Sheridan - Green */
+.custom-avatar[data-color="#7cbb00"] {
+    background-color: #7cbb00;
+}
+
+/* Service Cloud - Blue */
+.custom-avatar[data-color="#0078d7"] {
+    background-color: #0078d7;
+}
+
+.message-content {
+    flex: 1;
+}
+
+.message-header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+}
+
+.speaker-name {
+    font-weight: 700;
+    color: #1d1c1d;
+}
+
+.app-badge {
+    background-color: #e8f5fa;
+    color: #1264a3;
+    border-radius: 4px;
+    padding: 2px 6px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.message-time {
+    color: #616061;
+    font-size: 12px;
+}
+
+.message-text {
+    font-size: 15px;
+    line-height: 1.46668;
+    color: #1d1c1d;
+}
+
+.app-message .message-text {
+    color: #1264a3;
+}
+
+/* Force circular avatar shape */
+.circular-avatar {
+    border-radius: 50% !important;
+    overflow: hidden !important;
+}
+
+.circular-avatar * {
+    border-radius: 50% !important;
+}
+
+/* Enhanced avatar styles */
+.user-avatar, 
+.app-avatar {
+    --slds-c-avatar-color-background: inherit !important;
+    --slds-c-avatar-radius-border: 50% !important;
+}
+
+/* Make sure avatar styles have high specificity */
+lightning-avatar.user-avatar[data-avatar-color],
+lightning-avatar.app-avatar[data-avatar-color] {
+    --slds-c-avatar-color-background: var(--avatar-color, #706e6b) !important;
+    background-color: var(--avatar-color, #706e6b) !important;
+    --slds-c-avatar-radius-border: 50% !important;
+}
+
+/* Override any Salesforce styling */
+.slack-swarm-container lightning-avatar .slds-avatar {
+    background-color: var(--avatar-color, inherit) !important;
+    border-radius: 50% !important;
+    overflow: hidden;
+}
+
+/* Force circle shape on avatars */
+.slack-swarm-container lightning-avatar::part(slds-avatar) {
+    border-radius: 50% !important;
+}
+
+/* Additional override for square avatars */
+.slack-swarm-container .avatar lightning-avatar img,
+.slack-swarm-container .avatar lightning-avatar span {
+    border-radius: 50% !important;
+}
+
+/* Avatar preview styles for configuration */
+.avatar-preview {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    background-color: var(--slds-g-color-neutral-base-50, #706e6b);
+}
+
+/* Color picker container styles */
+.color-picker-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.color-preview {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    background-color: var(--slds-g-color-neutral-base-50, #706e6b);
+}
+
+/* Input area styles */
+.input-container {
+    padding: 0 16px 16px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.message-controls {
+    display: flex;
+    padding: 8px 0;
+    gap: 12px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.message-input {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 8px 12px;
+}
+
+.text-input {
+    flex: 1;
+    min-height: 36px;
+}
+
+.placeholder {
+    color: #616061;
+    font-size: 15px;
+}
+
+.send-button {
+    margin-left: 8px;
+}
+
+/* Demo controls */
+.demo-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    border-top: 1px solid #e5e5e5;
+    background-color: #f8f8f8;
+    position: relative;
+}
+
+.next-message-button {
+    margin-bottom: 16px;
+}
+
+/* Configuration Panel Styles */
+.config-panel {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 16px;
+}
+
+.config-header {
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.config-header h2 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.config-description {
+    color: #616061;
+    font-size: 14px;
+}
+
+.config-message-list {
+    flex: 1;
+    overflow-y: auto;
+    margin-bottom: 16px;
+}
+
+.config-message-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    background-color: #fff;
+}
+
+.config-message-preview {
+    display: flex;
+    gap: 12px;
+    flex: 1;
+}
+
+.config-message-actions {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.config-actions {
+    display: flex;
+    margin-bottom: 16px;
+}
+
+.config-footer {
+    display: flex;
+    justify-content: flex-end;
+    padding-top: 16px;
+    border-top: 1px solid #e5e5e5;
+}
+
+/* Settings Menu Styles */
+.settings-container {
+    position: relative;
+    display: inline-block;
+}
+
+.settings-trigger {
+    cursor: pointer;
+}
+
+.settings-dropdown {
+    position: absolute;
+    right: 0;
+    top: 40px;
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    z-index: 10;
+    min-width: 180px;
+}
+
+.settings-menu-item {
+    padding: 10px 16px;
+    cursor: pointer;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.settings-menu-item:hover {
+    background-color: #f8f8f8;
+}
+
+.settings-menu-item:not(:last-child) {
+    border-bottom: 1px solid #e5e5e5;
+}

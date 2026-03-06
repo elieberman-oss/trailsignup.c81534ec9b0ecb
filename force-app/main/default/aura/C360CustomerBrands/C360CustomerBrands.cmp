@@ -1,0 +1,76 @@
+<aura:component implements="flexipage:availableForRecordHome">
+    
+    
+    
+    <aura:attribute name="BrandName1"  type="String" default="Northern Trail Outfitters"/>
+    <aura:attribute name="BrandImage1"  type="String" default="https://i.imgur.com/5f4u4V3.png"/>
+    
+    <aura:attribute name="BrandName2"  type="String" default="Alpine"/>
+    <aura:attribute name="BrandImage2"  type="String" default="https://i.imgur.com/nTYPYET.png"/>
+    
+    <aura:attribute name="BrandName3"  type="String" default=""/>
+    <aura:attribute name="BrandImage3"  type="String" default=""/>
+    
+    <aura:attribute name="BrandName4"  type="String" default=""/>
+    <aura:attribute name="BrandImage4"  type="String" default=""/>
+    
+    <aura:attribute name="BrandName5"  type="String" default=""/>
+    <aura:attribute name="BrandImage5"  type="String" default=""/>
+    
+    <aura:attribute name="BrandName6"  type="String" default=""/>
+    <aura:attribute name="BrandImage6"  type="String" default=""/>
+    
+    <aura:attribute name="collapsed" type="Boolean" access="global" default="false"></aura:attribute> 
+    <lightning:card>
+        <aura:set attribute="title">
+            <a class="no-underline">
+                <div class= "slds-media slds-media_center " onclick="{!c.collapse}"  >                
+                    <div class = "slds-media_figure">
+                        <aura:if isTrue="{!not(v.collapsed)}">
+                            <lightning:icon iconName="utility:chevrondown" size="x-small"></lightning:icon>
+                            <aura:set attribute="else">
+                                <lightning:icon iconName="utility:chevronright" size="x-small"></lightning:icon>
+                            </aura:set>
+                        </aura:if>
+                        
+                    </div>
+                    <div class = "slds-media_body slds-m-left_small">                    
+                        <div class ="slds-text-heading_small slds-truncate slds-has-flexi-truncate" style="font-weight:bold;">Customer Brands</div>
+                        
+                    </div>
+                    
+                </div>
+            </a>
+        </aura:set>
+        
+        
+        <aura:if isTrue="{!not(v.collapsed)}">
+            
+            <!-- Transactions -->
+            <lightning:layout class="slds-m-horizontal_small slds-p-bottom_xx-small">
+                <lightning:layoutItem>
+                    <img src="{!v.BrandImage1}" width="28"></img>
+                    <span class="metric-title slds-p-left_x-small">{!v.BrandName1}</span>
+                </lightning:layoutItem>
+                
+            </lightning:layout>
+            
+            <!-- Avg Order Value -->    
+            <lightning:layout class="slds-m-horizontal_small slds-p-bottom_xx-small">
+                <lightning:layoutItem>
+                    <img src="{!v.BrandImage2}" width="28"></img>
+                    <span class="metric-title slds-p-left_x-small">{!v.BrandName2}</span>
+                </lightning:layoutItem>
+                
+            </lightning:layout>
+            
+            <aura:if isTrue="{!v.BrandName3}"><lightning:layout class="slds-m-horizontal_small slds-p-bottom_xx-small">	<lightning:layoutItem>	<img src="{!v.BrandImage3}" width="28"></img>	<span class="metric-title slds-p-left_x-small">{!v.BrandName3}</span>	</lightning:layoutItem>	</lightning:layout></aura:if>
+            <aura:if isTrue="{!v.BrandName4}"><lightning:layout class="slds-m-horizontal_small slds-p-bottom_xx-small">	<lightning:layoutItem>	<img src="{!v.BrandImage4}" width="28"></img>	<span class="metric-title slds-p-left_x-small">{!v.BrandName4}</span>	</lightning:layoutItem>	</lightning:layout></aura:if>
+            <aura:if isTrue="{!v.BrandName5}"><lightning:layout class="slds-m-horizontal_small slds-p-bottom_xx-small">	<lightning:layoutItem>	<img src="{!v.BrandImage5}" width="28"></img>	<span class="metric-title slds-p-left_x-small">{!v.BrandName5}</span>	</lightning:layoutItem>	</lightning:layout></aura:if>
+            <aura:if isTrue="{!v.BrandName6}"><lightning:layout class="slds-m-horizontal_small slds-p-bottom_xx-small">	<lightning:layoutItem>	<img src="{!v.BrandImage6}" width="28"></img>	<span class="metric-title slds-p-left_x-small">{!v.BrandName6}</span>	</lightning:layoutItem>	</lightning:layout></aura:if>
+            
+        </aura:if>
+        
+    </lightning:card>
+    
+</aura:component>

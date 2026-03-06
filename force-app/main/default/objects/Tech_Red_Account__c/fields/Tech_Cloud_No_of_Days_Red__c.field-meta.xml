@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tech_Cloud_No_of_Days_Red__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF(ISBLANK(Tech_Cloud_Red_End_Date__c),TODAY()- Tech_Cloud_Red_Start_Date__c,Tech_Cloud_Red_End_Date__c-Tech_Cloud_Red_Start_Date__c)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label># of Days Red</label>
+    <precision>18</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Number</type>
+    <unique>false</unique>
+</CustomField>

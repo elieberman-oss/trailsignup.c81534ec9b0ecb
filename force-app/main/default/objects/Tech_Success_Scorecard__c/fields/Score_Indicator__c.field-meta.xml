@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Score_Indicator__c</fullName>
+    <externalId>false</externalId>
+    <formula>IF( Score__c &gt;= 76, IMAGE(&quot;/img/samples/color_green.gif&quot;, &quot;green&quot;, 30, 30),
+IF( Score__c &gt;= 51,IMAGE(&quot;/img/samples/color_yellow.gif&quot;, &quot;yellow&quot;, 30, 30),
+IMAGE(&quot;/img/samples/color_red.gif&quot;, &quot;red&quot;, 30, 30)))</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Score Indicator</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

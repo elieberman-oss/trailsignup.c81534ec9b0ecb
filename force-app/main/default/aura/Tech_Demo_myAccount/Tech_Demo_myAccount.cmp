@@ -1,0 +1,183 @@
+<aura:component implements="forceCommunity:availableForAllPageTypes" access="global" >
+    
+    <aura:attribute name="data" type="Map" default="" /> 
+    <aura:attribute name="ProdName" type="String" default="" /> 
+    <aura:attribute name="ServiceLevel" type="String" default="" /> 
+    <aura:attribute name="Header1" type="String" default="" /> 
+    <aura:attribute name="Detail1" type="String" default="" /> 
+    <aura:attribute name="Header2" type="String" default="" /> 
+    <aura:attribute name="Detail2" type="String" default="" /> 
+    <aura:attribute name="ProdName2" type="String" default="" /> 
+    <aura:attribute name="Header3" type="String" default="" /> 
+    <aura:attribute name="Detail3" type="String" default="" /> 
+    <aura:attribute name="Header4" type="String" default="" /> 
+    <aura:attribute name="Detail4" type="String" default="" />   
+    <aura:attribute name="ButtonLink" type="String" default="" />      
+    <aura:handler name="init" value="{!this}" action="{!c.init}"/>
+    
+    <div class="wrapper">
+        <div class="slds-clearfix slds-border_bottom slds-p-bottom_x-small slds-m-bottom_small">
+            <div class="slds-float_left">
+                <div class="slds-text-heading_small"></div>
+            </div>
+            <div class="slds-float_right slds-text-align_right">
+                <div class="">
+                    <a href="" style="color: #58B08A;">Add New Plan</a>
+                </div>
+            </div>
+        </div>
+        <div class="card-wrapper">
+            <lightning:accordion aura:id="accordion" activeSectionName="A">
+                <lightning:accordionSection name="A" label="Verde">
+                    <aura:set attribute="body">
+                        <div class="wrapper">
+                            <!--h2 class="slds-text-heading_medium slds-p-top_large">Installed Products</h2>
+                            <div class="slds-grid slds-p-bottom_medium">
+                                <aura:iteration items="{!v.ProdName }" var="item">
+                                    
+                                    <div class="slds-p-horizontal_small slds-p-top_small slds-size_1-of-4">
+                                        <div class="slds-box" style="height: 80px;">
+                                            <img src="{! item.image }" />
+                                        </div>
+                                    </div>
+                                </aura:iteration>
+                            </div-->
+                            
+                            
+                            <lightning:tabset>
+                                <lightning:tab label="Services">
+                                    
+                                    <div class="slds-grid slds-wrap slds-m-vertical_medium">
+                                        <aura:iteration items="{! v.data.installedProducts }" var="item">
+                                            <div class="slds-size_1-of-3 slds-p-horizontal_small">
+                                                
+                                                <div class="slds-box">
+                                                    
+                                                    <h2 class="slds-text-heading_medium">
+                                                        <a href ="www.google.com" style="color: #58B08A;" data-recId="{! item.id }">{! item.title }</a></h2>
+                                                    <p style="color: #bbb; border-bottom: 1px solid #ddd; ">{! item.status }</p>
+                                                    
+                                                    <div class="details">
+                                                        <aura:iteration items="{! item.details }" var="detail">
+                                                            
+                                                            <div class="slds-clearfix slds-border_bottom slds-p-vertical_x-small">
+                                                                <div class="slds-float_left">
+                                                                    <div class="">{! detail.label }</div>
+                                                                </div>
+                                                                <div class="slds-float_right slds-text-align_right">
+                                                                    <div class="">{! detail.value }</div>
+                                                                </div>
+                                                            </div>
+                                                            
+                                                        </aura:iteration>
+                                                    </div> 
+                                                    <aura:if isTrue="{! item.button }">
+                                                        <div class="slds-text-align_center slds-p-vertical_small">
+                                                            <lightning:button variant="neutral" label="{! item.button }" title="{! item.button }" onclick="{! c.openCommunityPage }" />
+                                                        </div>
+                                                    </aura:if>
+                                                </div>
+                                                
+                                            </div> 
+                                        </aura:iteration>
+                                    </div>
+                                    
+                                    <!--div class="slds-grid slds-wrap slds-p-top_medium">
+                                        <h2 class="slds-text-heading_medium slds-size_1-of-1">Premium Services</h2>
+                                        <aura:iteration items="{! v.data.premiumServices }" var="service">
+                                            <div class="slds-p-horizontal_small slds-p-top_small slds-size_1-of-4">
+                                                <div class="slds-box" style="height: 100px;">
+                                                    <img src="{! service.image }" />
+                                                </div>
+                                            </div>
+                                        </aura:iteration>
+                                    </div-->
+                                    
+                                    
+                                </lightning:tab>
+                                <!--<lightning:tab label="Usage">
+                                    
+                                    <div class="slds-m-vertical_xx-large">
+                                        <img src="/self/s/sfsites/c/resource/Auto_UsageGraph?" />
+                                    </div>
+                                </lightning:tab>-->
+                                <lightning:tab label="Trial Information">
+                                    
+                                    <div class="wrapper">
+                                        <h3 class="slds-text-heading_medium slds-p-vertical_small">Trial Overview</h3>
+                                        
+                                        <div class="slds-grid slds-wrap">
+                                            
+                                            <div class="slds-size_1-of-2 slds-p-right_small">
+                                                
+                                                <div class="slds-clearfix slds-p-vertical_small slds-border_bottom">
+                                                    <div class="slds-float_left">
+                                                        <div class="" style="font-size: 0.9rem;">Trial Product</div>
+                                                    </div>
+                                                    <div class="slds-float_right slds-text-align_right">
+                                                        <div class="" style="font-size: 0.9rem;">Cloud Security Monitoring</div>
+                                                    </div>
+                                                </div>
+                                                <div class="slds-clearfix slds-p-vertical_small slds-border_bottom">
+                                                    <div class="slds-float_left">
+                                                        <div class="" style="font-size: 0.9rem;">Trial Length</div>
+                                                    </div>
+                                                    <div class="slds-float_right slds-text-align_right">
+                                                        <div class="" style="font-size: 0.9rem;">30 Days</div>
+                                                    </div>
+                                                </div>
+                                                <div class="slds-clearfix slds-p-vertical_small slds-border_bottom">
+                                                    <div class="slds-float_left">
+                                                        <div class="" style="font-size: 0.9rem;">Days Remaining</div>
+                                                    </div>
+                                                    <div class="slds-float_right slds-text-align_right">
+                                                        <div class="" style="font-size: 0.9rem;">28 Days</div>
+                                                    </div>
+                                                </div>
+                                                
+                                            </div>
+                                            <div class="slds-size_1-of-2 slds-p-left_small">
+                                                
+                                                <div class="slds-clearfix slds-p-vertical_small slds-border_bottom">
+                                                    <div class="slds-float_left">
+                                                        <div class="" style="font-size: 0.9rem;">Start Date</div>
+                                                    </div>
+                                                    <div class="slds-float_right slds-text-align_right">
+                                                        <div class="" style="font-size: 0.9rem;">06/07/23</div>
+                                                    </div>
+                                                </div>
+                                                <div class="slds-clearfix slds-p-vertical_small slds-border_bottom">
+                                                    <div class="slds-float_left">
+                                                        <div class="" style="font-size: 0.9rem;">End Date</div>
+                                                    </div>
+                                                    <div class="slds-float_right slds-text-align_right">
+                                                        <div class="" style="font-size: 0.9rem;">07/06/23</div>
+                                                    </div>
+                                                </div>
+                                                <div class="slds-clearfix slds-p-vertical_small slds-border_bottom">
+                                                    <div class="slds-float_left">
+                                                        <div class="" style="font-size: 0.9rem;">Team Members</div>
+                                                    </div>
+                                                    <div class="slds-float_right slds-text-align_right">
+                                                        <div class="" style="font-size: 0.9rem;">0</div>
+                                                    </div>
+                                                </div>
+                                                
+                                            </div>
+                                            
+                                            <div class="slds-size_1-of-1 slds-m-vertical_large slds-text-align_center">
+                                                <lightning:button variant="neutral" label="View Details" title="Brand action"/>
+                                                <lightning:button variant="neutral" label="Upgrade Plan" title="Brand action"/>
+                                                <lightning:button variant="neutral" label="Add Team Member" title="Brand action"/>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </lightning:tab>
+                            </lightning:tabset>
+                        </div>
+                    </aura:set>
+                </lightning:accordionSection>
+            </lightning:accordion>
+        </div>
+    </div>
+</aura:component>

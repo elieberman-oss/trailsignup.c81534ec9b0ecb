@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Measure__c</fullName>
+    <label>Measure</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Measure_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Total Platform Usage</fullName>
+                <default>false</default>
+                <label>Total Platform Usage</label>
+            </value>
+            <value>
+                <fullName>Monthly Active Users %</fullName>
+                <default>false</default>
+                <label>Monthly Active Users %</label>
+            </value>
+            <value>
+                <fullName>NPS</fullName>
+                <default>false</default>
+                <label>NPS</label>
+            </value>
+            <value>
+                <fullName>Likelihood to Renew</fullName>
+                <default>false</default>
+                <label>Likelihood to Renew</label>
+            </value>
+            <value>
+                <fullName>CLV</fullName>
+                <default>false</default>
+                <label>CLV</label>
+            </value>
+            <value>
+                <fullName>Event Attendance</fullName>
+                <default>false</default>
+                <label>Event Attendance</label>
+            </value>
+            <value>
+                <fullName>CSAT</fullName>
+                <default>false</default>
+                <label>CSAT</label>
+            </value>
+            <value>
+                <fullName>Age of Cases</fullName>
+                <default>false</default>
+                <label>Age of Cases</label>
+            </value>
+            <value>
+                <fullName>Severity of Cases</fullName>
+                <default>false</default>
+                <label>Severity of Cases</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Adoption</controllingFieldValue>
+            <valueName>Total Platform Usage</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Adoption</controllingFieldValue>
+            <valueName>Monthly Active Users %</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Adoption</controllingFieldValue>
+            <valueName>NPS</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renewal</controllingFieldValue>
+            <valueName>Likelihood to Renew</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renewal</controllingFieldValue>
+            <valueName>CLV</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Renewal</controllingFieldValue>
+            <valueName>Event Attendance</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>CSAT</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>Age of Cases</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Service</controllingFieldValue>
+            <valueName>Severity of Cases</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

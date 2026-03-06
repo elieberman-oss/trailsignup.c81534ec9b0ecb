@@ -1,0 +1,11 @@
+<design:component>
+    <design:attribute name="JourneyDesc1" label="Social Post Desc1"/>
+    <design:attribute name="JourneyImage1" label="Social Post Image1 "/>
+    
+    <design:attribute name="JourneyDesc2" label="Social Post Desc2"/>
+    <design:attribute name="JourneyImage2" label="Social Post Image2 "/>
+    
+    <design:attribute name="JourneyDesc3" label="Social Post Desc3"/>
+    <design:attribute name="JourneyImage3" label="Social Post Image3 "/>
+
+</design:component>

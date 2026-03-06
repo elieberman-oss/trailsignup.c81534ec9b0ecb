@@ -1,0 +1,96 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+
+    <aura:attribute name="FamilyName" type="String" default="Bailey"/>
+    <aura:attribute name="Icon" type="String" default="standard:household"/>   
+    <aura:attribute name="AdditionalMembers" type="String" default="3"/>
+    <aura:attribute name="HouseholdMember1Image" type="String" default="https://source.unsplash.com/OeXcIHFwtsM/200x250"/>
+    <aura:attribute name="HouseholdMember1Name" type="String" default="Lauren Bailey"/>
+    <aura:attribute name="HouseholdMember1Title" type="String" default="Main Contact"/>
+    <aura:attribute name="HouseholdMember1Age" type="String" default="43"/>
+    <aura:attribute name="HouseholdMember2Image" type="String" default="https://i.imgur.com/KpUIGFn.png"/>
+    <aura:attribute name="HouseholdMember2Name" type="String" default="Paul Bailey"/>
+    <aura:attribute name="HouseholdMember2Title" type="String" default="Husband"/>
+    <aura:attribute name="HouseholdMember2Age" type="String" default="40"/>
+    <aura:attribute name="HouseholdMember3Image" type="String" default="https://i.imgur.com/wHtltOn.png"/>
+    <aura:attribute name="HouseholdMember3Name" type="String" default="Nora Bailey"/>
+    <aura:attribute name="HouseholdMember3Title" type="String" default="Daughter"/>
+    <aura:attribute name="HouseholdMember3Age" type="String" default="7"/>
+
+    <lightning:card title="{!'The ' + v.FamilyName + ' Family'}" iconName="{!v.Icon}" variant="base">
+        <aura:set attribute="actions">
+            <lightning:button class="slds-theme_brand" variant="brand" label="Add to Household"></lightning:button>
+        </aura:set>
+        <aura:set attribute="footer"><a target="_blank" class="slds-text-link" href="">{!'View More (' + v.AdditionalMembers + ')'}</a></aura:set>
+        <div style="padding:10px;" class="slds-card__body_inner">
+            <lightning:input class="slds-m-bottom_small" label="Input label" placeholder="Search Family Members" type="text" variant="label-hidden"></lightning:input>
+            <ul class="slds-list_vertical-space-medium">
+                <li class="slds-item">
+                    <lightning:layout horizontalAlign="spread">
+                        <lightning:layoutItem>
+                            <div class="slds-media">
+                                <div class="slds-media__figure">
+                                    <lightning:avatar alternativeText="" size="large" src="{!v.HouseholdMember1Image}" variant="circle"></lightning:avatar>
+                                </div>
+                                <div class="slds-media__body"><a target="_blank" class="slds-text-link" href="">{!v.HouseholdMember1Name}</a>
+                                    <div style="color: rgb(81, 79, 77); font-size: 13px;">
+                                        <p>{! v.HouseholdMember1Title + ' (' + v.HouseholdMember1Age + ')'} </p>
+                                    </div>
+                                </div>
+                                <div class="slds-media__figure slds-media__figure_reverse"></div>
+                            </div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <lightning:buttonGroup>
+                                <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="View Profile"></lightning:button>
+                            </lightning:buttonGroup>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                </li>
+                <li class="slds-item">
+                    <lightning:layout horizontalAlign="spread">
+                        <lightning:layoutItem>
+                            <div class="slds-media">
+                                <div class="slds-media__figure">
+                                    <lightning:avatar alternativeText="" size="large" src="{!v.HouseholdMember2Image}" variant="circle"></lightning:avatar>
+                                </div>
+                                <div class="slds-media__body"><a target="_blank" class="slds-text-link" href="">{!v.HouseholdMember2Name}</a>
+                                    <div style="color: rgb(81, 79, 77); font-size: 13px;">
+                                        <p>{! v.HouseholdMember2Title + ' (' + v.HouseholdMember2Age + ')'} </p>
+                                    </div>
+                                </div>
+                                <div class="slds-media__figure slds-media__figure_reverse"></div>
+                            </div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <lightning:buttonGroup>
+                                <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="View Profile"></lightning:button>
+                            </lightning:buttonGroup>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                </li>
+                <li class="slds-item">
+                    <lightning:layout horizontalAlign="spread">
+                        <lightning:layoutItem>
+                            <div class="slds-media">
+                                <div class="slds-media__figure">
+                                    <lightning:avatar alternativeText="" size="large" src="{!v.HouseholdMember3Image}" variant="circle"></lightning:avatar>
+                                </div>
+                                <div class="slds-media__body"><a target="_blank" class="slds-text-link" href="">{!v.HouseholdMember3Name}</a>
+                                    <div style="color: rgb(81, 79, 77); font-size: 13px;">
+                                        <p>{! v.HouseholdMember3Title + ' (' + v.HouseholdMember3Age + ')'} </p>
+                                    </div>
+                                </div>
+                                <div class="slds-media__figure slds-media__figure_reverse"></div>
+                            </div>
+                        </lightning:layoutItem>
+                        <lightning:layoutItem>
+                            <lightning:buttonGroup>
+                                <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="View Profile"></lightning:button>
+                            </lightning:buttonGroup>
+                        </lightning:layoutItem>
+                    </lightning:layout>
+                </li>
+            </ul>
+        </div>
+    </lightning:card>
+</aura:component>

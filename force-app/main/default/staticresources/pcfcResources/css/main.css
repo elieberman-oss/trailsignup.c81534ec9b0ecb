@@ -1,0 +1,996 @@
+/* css */
+@import url('defaultStyles.css');
+
+/*font*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+* {
+    font-family: 'Montserrat', sans-serif!important;
+}
+/*banner buttons*/
+.banner-container a.btn-banner {
+    display: inline-block;
+    padding: 17px 25px;
+    font: 600 18px/22px 'Montserrat', sans-serif!important;
+    text-transform: uppercase;
+    color: #fff;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.banner-container a.btn-banner.btn-blue {
+    background: #4C91EE;
+}
+.banner-container a.btn-banner:hover {
+    background: #213159;
+    color: #fff;
+}
+
+/* large buttons */
+a.btn-large {
+    padding: 30px 25px;
+    font: 600 18px/22px 'Montserrat', sans-serif!important;
+    text-transform: uppercase;
+    color: #fff!important;
+    border-radius: 10px;
+    text-align: center;
+}
+a.btn-large.btn-green {
+    background: #56B8BB;
+}
+a.btn-large.btn-blue {
+    background: #4C91EE;
+}
+a.btn-large.btn-blue:hover {
+    background: #213159;
+}
+
+/* default buttons */
+a.btn-default {
+    padding: 13px 30px;
+    font: 600 16px/24px 'Montserrat', sans-serif!important;
+    color: #fff!important;
+    border-radius: 10px;
+    text-align: center;
+}
+a.btn-default.btn-blue {
+    background: #4C91EE;
+}
+a.btn-default.btn-blue:hover {
+    background: #213159;
+}
+a.btn-default.btn-green {
+    background: #56B8BB;
+}
+
+/* titles */
+h2.content-title {
+    font: 700 40px/49px 'Montserrat', sans-serif!important;
+    color: #213159;
+    padding: 50px 0 20px;
+}
+p.content-sub-title {
+    font: 400 16px/24px 'Montserrat', sans-serif!important;
+    color: #475066;
+}
+
+/* header */
+.forceCommunityThemeNav .mainNavItem,
+.forceCommunityThemeHeaderCompact .themeUtils {
+    padding-left: 30px!important;
+}
+.forceCommunityThemeNav .mainNavItem .linkBtn {
+    font: 400 16px/30px 'Montserrat', sans-serif!important;
+    padding: 10px 5px!important;
+}
+.forceCommunityThemeNav .uiMenuList {
+    top: 10px!important;
+}
+
+/* home page banner */
+.banner-container {
+    background: url('/px/s/sfsites/c/resource/pcfcResources/img/homeBanner.jpg') no-repeat center;
+    background-size: 100%;
+    margin-top: 5px;
+    min-height: 480px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+}
+.banner-container.partner-registration-banner {
+    background: url('/px/s/sfsites/c/resource/pcfcResources/img/partnerRegBanner.jpg') no-repeat center;
+}
+.banner-container h1.banner-title {
+    color: #fff;
+    text-transform: uppercase;
+    font: 700 64px/78px 'Montserrat', sans-serif!important;
+}
+.banner-container h4.banner-subtitle {
+    font: 400 24px/29px 'Montserrat', sans-serif!important;
+    color: #fff;
+    text-transform: uppercase;
+}
+
+/* banner with buttons and digits*/
+.learning-banner {
+    position: relative;
+    background: url('/px/s/sfsites/c/resource/pcfcResources/img/learningBanner.jpg') no-repeat;
+	border-radius: 10px;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+.learning-banner__content {
+    padding: 80px 0;
+}
+.learning-banner .learning-banner__title {
+    text-align: center;
+    font: 700 48px/72px 'Montserrat', sans-serif!important;
+	text-transform: uppercase;
+    color: #fff;
+    padding-bottom: 40px;
+}
+.learning-banner__statistics {
+    display: flex;
+    justify-content: center;
+}
+.learning-banner__statistics .statistics-item {
+    text-align: center;
+    position: relative;
+    max-width: 250px;
+    width: 100%;
+}
+.learning-banner__statistics .statistics-item > h2 {
+    font: 700 64px/96px 'Montserrat', sans-serif!important;
+    color: #fff;
+}
+.learning-banner__statistics .statistics-item > span {
+    font: 400 16px/24px 'Montserrat', sans-serif!important;
+    text-transform: uppercase;
+    color: #fff;
+}
+.learning-banner__statistics .statistics-item:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    border-radius: 50px;
+    width: 1px;
+    height: 80px;
+    background: #fff;
+    top: 23px;
+    right: 0;
+}
+.learning-banner__buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    text-align: center;
+    padding-top: 60px;
+}
+.learning-banner__buttons .banner-btn__item {
+    display: inline-block;
+    text-transform: uppercase;
+}
+.learning-banner__buttons .banner-btn__item:first-child {
+    margin-right: 20px;
+}
+
+/* column tiles styles */
+.column-tiles-container {
+	display: flex;
+	gap: 40px;
+}
+.column-tile-item {
+	padding: 20px 20px 80px 20px;
+	background: #fff;
+    border-radius: 10px;
+	box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.1);
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	width: 25%;
+	position: relative;
+    transition: .1s;
+}
+.column-tile-item .tile-item__img {
+    width: 60px;
+    height: 60px;
+}
+.column-tile-item h3.tile-item__title {
+	font: 700 24px/36px 'Montserrat', sans-serif!important;
+	color: #213159;
+}
+.column-tile-item p.tile-item__text {
+	font: 400 16px/24px 'Montserrat', sans-serif!important;
+    color: #475066;
+}
+.column-tile-item a.tile-item__more-link {
+	font: 400 14px/21px 'Montserrat', sans-serif!important;
+	color: #475066;
+	position: absolute;
+	bottom: 20px;
+	right: 20px;
+	text-decoration: none;
+}
+.column-tile-item a.tile-item__more-link .tile-item-link__icon {
+    margin-left: 5px;
+}
+
+/* row tiles */
+.row-tiles-container {
+	display: flex;
+	gap: 40px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.row-tile-item {
+	padding: 40px;
+	background: #fff;
+	box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.1);
+	display: flex;
+	flex-direction: row;
+	gap: 40px;
+	width: calc(50% - 20px);
+	position: relative;
+    border-radius: 10px;
+    transition: .1s;
+}
+.row-tile-item:hover {
+    box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.35);
+    transform: scale(1.02);
+}
+.row-tile-item .row-tile__image-container .tile-item__img {
+	width: 60px;
+	height: 60px;
+}
+.row-tile-item .row-tile__description-container {
+    flex: 1;
+}
+.row-tile-item h3.tile-item__title {
+	font: 700 18px/27px 'Montserrat', sans-serif!important;
+	color: #213159;
+}
+.row-tile-item p.tile-item__text {
+	font: 400 16px/24px 'Montserrat', sans-serif!important;
+	color: #475066;
+}
+.row-tile-item a.btn-default {
+    margin-top: 40px;
+    display: inline-block;
+}
+
+
+/* FOOTER */
+.pcfc-wrapper {
+	margin: 0 auto;
+	max-width: 1360px;
+	padding: 0 15px;
+}
+.footer-section {
+	background: #213159;
+    margin-top: 80px;
+}
+.footer-section .footer-logo {
+    display: block;
+    margin-bottom: 80px;
+}
+.footer-section .footer-social a{
+    margin-right: 10px;
+}
+.footer-inner {
+	display: flex;
+	justify-content: space-between;
+	padding: 85px 0 0;
+}
+.footer-nav{
+	display: flex;
+	justify-content: flex-end;
+	gap: 80px;
+}
+.footer-nav__box > .accordion-toggle{
+	display: none;
+}
+.footer-nav__box > label{
+	font: 600 16px/20px 'Montserrat', sans-serif!important;
+    text-transform: uppercase;
+	color: #fff;
+	letter-spacing: 0.03em;
+	position: relative;
+	display: block;
+	margin-bottom: 40px;
+}
+.footer-nav__box > .accordion-body{
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.footer-nav__box a.footer-nav__list-item {
+	font: 400 16px/20px 'Montserrat', sans-serif!important;
+	color: #6279B2;
+	text-decoration: none;
+}
+.footer-nav__box a.footer-nav__list-item:hover {
+    color: #fff;
+}
+
+/* updates list */
+.updates-container {
+	display: flex;
+	flex-direction: column;
+	gap: 40px;
+}
+.updates-container .updates-item {
+	box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.1);
+	padding: 30px;
+	background: #fff;
+	border-radius: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+.updates-container .updates-item .updates-item__title {
+	font: 700 18px/27px 'Montserrat', sans-serif!important;
+	color: #213159!important;
+}
+.updates-container .updates-item .updates-item__title span {
+	color: #56B8BB!important;
+}
+.updates-container .updates-item .updates-item__text {
+	font: 400 14px/21px 'Montserrat', sans-serif!important;
+	color: #475066;
+}
+
+.updates-item__bottom {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: #919499;
+	font: 400 14px/21px 'Montserrat', sans-serif!important;
+}
+
+/* footer bottom */
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 150px 0 40px;
+}
+.footer-bottom .footer-bottom__left,
+.footer-bottom .footer-bottom__right a {
+    font: 400 14px/17px 'Montserrat', sans-serif!important;
+    color: #6279B2;
+    text-decoration: none;
+}
+.footer-bottom .footer-bottom__right a {
+    border-right: 1px solid #6279B2;
+    padding: 0 10px;
+}
+.footer-bottom .footer-bottom__right a:last-child {
+    border-right: none;
+}
+.footer-bottom .footer-bottom__right a:hover {
+    text-decoration: underline!important;
+    color: #fff;
+}
+
+/* CHANNEL MANAGER */
+.channel-manager-container {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+.channel-manager__inner {
+    border-radius: 10px;
+	box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.1);
+    padding: 30px;
+    margin-bottom: 40px;
+    background: #fff;
+}
+.channel-manager__title {
+    font: 700 18px/27px 'Montserrat', sans-serif!important;
+    color: #213159;
+    padding-bottom: 30px;
+    text-align: center;
+}
+.channel-manager__inner img {
+    width: 100%;
+}
+.channel-manager-container .btn-large img {
+    width: 22px;
+    height: 22px;
+    margin-right: 8px;
+    margin-top: -4px;
+}
+
+/* CURRENT LEVEL */
+.level-container {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+.level-container__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    border-radius: 10px;
+	box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.1);
+    padding: 40px 30px 50px;
+    margin-bottom: 40px;
+    background: #fff;
+}
+.level-container__title {
+    font: 700 24px/36px 'Montserrat', sans-serif!important;
+    color: #213159;
+}
+.level-container .benefits-title {
+    font: 600 16px/24px 'Montserrat', sans-serif!important;
+    color: #213159;
+    padding-bottom: 17px;
+}
+.level-container .benefits-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+.level-container .benefits-list .benefits-list__item {
+    font: 400 14px/21px 'Montserrat', sans-serif!important;
+    color: #475066;
+}
+
+/* PARTNER ONBOARDING */
+.Ptnr_Onbd_FmwkTasks .Ptnr_Onbd_FmwkCard.task {
+    padding: 20px;
+    height: auto;
+    align-self: stretch;
+}
+.Ptnr_Onbd_FmwkTasks .Ptnr_Onbd_FmwkCard .task-card {
+    padding: 30px;
+    box-shadow: 0px 4px 60px rgba(33, 49, 89, 0.1);
+    border-radius: 10px;
+    min-height: 200px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.Ptnr_Onbd_FmwkCard.task .task-card .status {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    width: auto;
+    font: 700 8px/12px 'Montserrat', sans-serif!important;
+    transform: rotate(-15deg);
+    text-transform: uppercase;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .icon-image {
+    height: 60px;
+    width: 60px;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .slds-media .slds-media__figure {
+    margin-right: 20px;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .icon-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .slds-media .slds-media__body .step {
+    font: 700 40px 'Montserrat', sans-serif!important;
+    color: #213159;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .slds-media .slds-media__body .title {
+    font: 600 18px 'Montserrat', sans-serif!important;
+    color: #213159;
+}
+
+.Ptnr_Onbd_FmwkCard.task .task-card .description {
+    height: 100%;
+    padding-top: 20px;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .description p {
+    font: 400 16px/24px 'Montserrat', sans-serif!important;
+    color: #475066;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .action-button {
+    position: relative;
+    right: 0;
+    bottom: 0;
+    margin-top: 35px;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .action-button .action.slds-button {
+    padding: 13px 30px;
+    font: 600 16px/24px 'Montserrat', sans-serif!important;
+    color: #fff!important;
+    background: #4C91EE;
+    border-radius: 10px;
+    text-align: center;
+    border: 0 none;
+}
+.Ptnr_Onbd_FmwkCard.task .task-card .action-button .action.slds-button:hover {
+    background: #213159;
+}
+
+/* ONBOARDING BANNER */
+.onboarding-banner {
+    height: 350px;
+    border-radius: 10px;
+    background: url('/px/s/sfsites/c/resource/pcfcResources/img/onboardingBanner.jpg') no-repeat;
+    background-size: cover; 
+}
+
+/* ONBOARDING HEADER LINE */
+.Ptnr_Onbd_FmwkHeader {
+    color: #fff;
+    font-size: unset!important;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: flex;
+}
+.Ptnr_Onbd_FmwkHeader .main {
+    padding: 0!important;
+}
+.Ptnr_Onbd_FmwkHeader .main .main-text{
+    font: 600 32px/48px 'Montserrat', sans-serif!important;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.Ptnr_Onbd_FmwkHeader .main .icon {
+    padding-left: 0;
+}
+.Ptnr_Onbd_FmwkHeader .counter {
+    padding: 0!important;
+    font: 600 32px 'Montserrat', sans-serif!important;
+    text-align: right!important;
+}
+.Ptnr_Onbd_FmwkHeader .counter .completed-text {
+    font-size: 10px;
+}
+
+/* ONBOARDING VIDEO SECTION */
+.js-content.forceCommunityCardLayout {
+    padding: 60px;
+    background-color: #fff!important;
+    border-radius: 10px;
+    box-shadow: 0px 4px 60px rgb(33 49 89 / 10%);
+}
+.js-content.forceCommunityCardLayout .js-content-title.slds-text-heading_large h1 span {
+    font: 700 36px/47px 'Montserrat', sans-serif!important;
+    color: #213159;
+}
+.js-content.forceCommunityCardLayout .js-content-subtitle span h3 {
+    font: 400 16px/24px 'Montserrat', sans-serif!important;
+    color: #475066;
+}
+
+
+/* LOGIN */
+.salesforceIdentityLoginBody2 {
+    background: url('/px/s/sfsites/c/resource/pcfcResources/img/loginPageBg.svg') no-repeat bottom left!important;
+    background-size: contain!important;
+}
+.authentication-section .authentication-container .communityLogoContainer {
+    width: 165px;
+    margin: 0 auto 30px;
+}
+.salesforceIdentityLoginBody2 .cCenterPanel {
+    max-width: 420px!important;
+    width: 100%;
+}
+.authentication-section .authentication-container .communityLogo {
+    width: 100%;
+}
+.authentication-section .authentication-container .inputContainer {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #DADDE5;
+    margin-bottom: 20px;
+}
+.authentication-section .authentication-container .inputIcon {
+    color: #A1A6B2;
+}
+.authentication-section .authentication-container .inputContainer .inputBox {
+    font-size: 16px;
+    color: #000;
+    width: 100%;
+}
+.authentication-section .authentication-container .inputContainer .inputBox::placeholder {
+    color: #A1A6B3;
+}
+.authentication-section .authentication-container .loginButton {
+    font: 600 16px 'Montserrat', sans-serif;
+    letter-spacing: 0.02em;
+    border-radius: 10px;
+    margin-top: 20px;
+    padding: 15px;
+}
+.authentication-section .authentication-container .inverseTextColor {
+    color: #475066!important;
+    font: 400 14px/19px 'Montserrat', sans-serif;
+}
+.authentication-section .authentication-container .employeeLoginLink {
+    margin-top: 15px;
+}
+
+/* MY LEARNING FLEX PAGE */
+.ltuiUserAchievementsCmp .ltuiTemplateMainCmp .item-status-badge {
+    font-weight: normal;
+    font-size: 10px!important;
+    padding: 3px 8px;
+}
+.ltuiUserAchievementsCmp .ltuiTemplateMainCmp .item-name-tile {
+    font-size: 14px;
+    text-align: center;
+    font-weight: normal;
+}
+.ltuiUserAchievementsCmp .tile-view .slds-box {
+    border: none;
+}
+.ltuiUserAchievementsCmp .ltuiTemplateMainCmp .cmp-header {
+    border-bottom: none;
+}
+
+/* CERTIFICATIONS */
+.forceCommunityDynamicCollectionGrid .js-content.forceCommunityCardLayout {
+    display: flex;
+    height: 100%;
+}
+
+/* HOME PAGE CMS IMAGES FIX*/
+.forceCommunityDynamicCollectionGrid .js-content.forceCommunityCardLayout > div {
+    width: 100%;
+}
+
+@media screen and (max-width: 1023px) {
+    /* channel manager and current level */
+    .channel-manager-container,
+    .level-container {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+
+    /* FOOTER */
+    .footer-inner {
+        flex-direction: column-reverse;
+        position: relative;
+        gap: 40px;
+        padding: 115px 0 0;
+    }
+    /* FOOTER LOGO */
+    .footer-section .footer-logo {
+        position: absolute;
+        top: 40px;
+        left: 0;
+    }
+    /* FOOTER ACCORDION */
+    .footer-nav{
+        flex-direction: column;
+        gap: 0;
+    }
+    .footer-nav__box {
+        padding: 15px 0 5px;
+        border-top: 0.5px solid #3D6098;
+    }
+    .footer-nav__box:last-child {
+        border-bottom: 0.5px solid #3D6098;
+    }
+    .footer-nav__box > .accordion-toggle{
+        position: absolute;
+        opacity: 0;
+        display: none;
+    }
+    .footer-nav__box > label{
+        position: relative;
+        display: block;
+        cursor: pointer;
+        margin-bottom: 10px;
+    }
+    .footer-nav__box > label:after {
+        content: '';
+        position: absolute;
+        right: 20px;
+        top: 3px;
+        transform: rotate(45deg);
+        transition: .1s transform;
+        width: 10px;
+        height: 10px;
+        border-right: solid 1px #3D6098;
+        border-bottom: solid 1px #3D6098;
+    }
+    .footer-nav__box > .accordion-body{
+        height: 0;
+        overflow: hidden;
+        gap: 0;
+    }
+    .footer-nav__box a.footer-nav__list-item {
+        padding: 7px 0;
+    }
+    .footer-nav__box > .accordion-toggle:checked ~ label:after{
+        transform: rotate(225deg);
+        border-color: #fff;
+    }
+    .footer-nav__box > .accordion-toggle:checked ~ .accordion-body{
+        height: auto;
+    }
+}
+
+@media screen and (max-width: 900px) {
+
+    /* home page banner */
+    .banner-container {
+        min-height: 330px;
+        border-radius: 0;
+        gap: 15px;
+    }
+    .banner-container h1.banner-title {
+        font-size: 36px!important;
+        line-height: 42px!important;
+    }
+    .banner-container h4.banner-subtitle {
+        font-size: 18px!important;
+        line-height: 24px!important;
+    }
+
+    /* column tiles */
+    .column-tiles-container {
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+    .column-tile-item {
+        width: calc(50% - 15px);
+    }
+
+    /* row tiles */
+    .row-tiles-container {
+        gap: 30px;
+    }
+    .row-tile-item {
+        width: calc(50% - 15px);
+        padding: 20px;
+    }
+
+    /* PARTNER ONBOARDING */
+    .Ptnr_Onbd_FmwkTasks .Ptnr_Onbd_FmwkCard.task {
+        padding: 10px;
+    }
+    .Ptnr_Onbd_FmwkTasks .Ptnr_Onbd_FmwkCard .task-card {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    /* header */
+    .forceCommunityThemeNav .mainNavItem,
+    .forceCommunityThemeHeaderCompact .themeUtils {
+        padding-left: 0!important;
+    }
+
+    /* titles */
+    h2.content-title {
+        font: 700 24px/29px 'Montserrat', sans-serif!important;
+        padding: 20px 0 0;
+    }
+    /* home page banner */
+    .banner-container {
+        background-size: cover;
+        min-height: 240px;
+        border-radius: 0;
+        gap: 5px;
+        margin: -16px -16px 0 -16px;
+    }
+    .banner-container h1.banner-title {
+        font-size: 24px!important;
+        line-height: 29px!important;
+    }
+    .banner-container h4.banner-subtitle {
+        font-size: 16px!important;
+        line-height: 24px!important;
+    }
+    .banner-container a.btn-banner {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 15px;
+    }
+    .banner-container a.btn-banner {
+        font-size: 16px;
+        line-height: 20px;
+        padding: 15px;
+    }
+
+    /* learning banner */
+    .learning-banner__statistics .statistics-item:nth-child(even)::after,
+    .learning-banner__statistics .statistics-item:not(:last-child)::after,
+    .learning-banner__statistics .statistics-item:nth-child(odd)::after,
+    .learning-banner__statistics .statistics-item:first-child::before,
+    .learning-banner__statistics .statistics-item:nth-child(2)::before {
+        display: none;
+    }
+    .learning-banner {
+	    position: relative;
+	    background: url('/px/s/sfsites/c/resource/pcfcResources/img/learningBannerMob.jpg') no-repeat;
+        border-radius: 0;
+        margin: -16px -16px 0 -16px;
+        background-size: cover;
+	}
+    .learning-banner__statistics {
+        justify-content: center;
+    }
+    .learning-banner__content {
+  	    padding: 40px 0;
+	}
+    .learning-banner .learning-banner__title {
+    	font: 700 24px/36px 'Montserrat', sans-serif!important;
+    	padding-bottom: 20px;
+	}
+    .learning-banner__statistics .statistics-item > h2 {
+	    font: 700 48px/72px 'Montserrat', sans-serif!important;
+	}
+	.learning-banner__statistics .statistics-item > span {
+ 	    font: 400 10px/15px 'Montserrat', sans-serif!important;
+	}
+    .learning-banner__buttons {
+	    padding-top: 40px;
+        max-width: 230px;
+        margin: 0 auto;
+	}
+    .learning-banner__buttons .banner-btn__item:first-child {
+        margin: 0 0 10px;
+    }
+    .learning-banner__buttons .banner-btn__item {
+        font: 600 16px/20px 'Montserrat', sans-serif!important;
+        padding: 15px 0;
+        max-width: 226px;
+        width: 100%;
+    }
+    .learning-banner__statistics .statistics-item {
+    	text-align: center;
+    	position: relative;
+    	max-width: 160px;
+    	width: 100%;
+	}
+
+    /* column tiles */
+    .column-tiles-container {
+        flex-direction: column;
+        gap: 16px;
+    }
+    .column-tile-item {
+        width: 100%;
+    }
+
+    /* row tiles */
+    .row-tiles-container {
+        gap: 16px;
+    }
+    .row-tile-item {
+        width: 100%;
+        padding: 20px;
+    }
+
+    /* uptades list */
+    .updates-container {
+        gap: 16px;
+    }
+    .updates-container .updates-item {
+        padding: 20px;
+    }
+
+    /* CHANNEL MANAGER */
+    .channel-manager__inner {
+        padding: 20px;
+        margin-bottom: 16px;
+    }
+    .channel-manager__title {
+        font: 700 18px/27px 'Montserrat', sans-serif!important;
+        color: #213159;
+        padding-bottom: 20px;
+    }
+    .channel-manager-container .btn-large {
+        padding: 20px;
+    }
+
+    /* CURRENT LEVEL */
+    .level-container__inner {
+        padding: 40px 20px 30px;
+        margin-bottom: 16px;
+    }
+    .level-container .btn-large {
+        padding: 20px;
+    }
+
+    /* FOOTER */
+    .footer-section {
+        margin-top: 40px;
+    }
+    .footer-left {
+        align-self: center;
+    }
+    .footer-bottom {
+        padding: 40px 0 30px;
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+
+    /* PARTNER ONBOARDING */
+    .Ptnr_Onbd_FmwkTasks .Ptnr_Onbd_FmwkCard.task {
+        padding: 8px 0;
+    }
+
+    /* ONBOARDING HEADER LINE */
+    .Ptnr_Onbd_FmwkHeader {
+        padding: 8px 16px;
+        align-items: center!important;
+    }
+    .Ptnr_Onbd_FmwkHeader .main .main-text{
+        font: 600 16px/21px 'Montserrat', sans-serif!important;
+        gap: 16px;
+    }
+    .Ptnr_Onbd_FmwkHeader .counter {
+        font: 600 24px 'Montserrat', sans-serif!important;
+    }
+    .Ptnr_Onbd_FmwkHeader .counter .completed-text {
+        font-size: 10px;
+    }
+
+    /* ONBOARDING VIDEO SECTION */
+    .js-content.forceCommunityCardLayout {
+        padding: 20px;
+    }
+    .js-content.forceCommunityCardLayout .js-content-title.slds-text-heading_large h1 span {
+        font: 700 24px/31px 'Montserrat', sans-serif!important;
+        color: #213159;
+    }
+}
+@media screen and (max-width: 375px){
+    .learning-banner__statistics {
+        gap: 0;
+    }
+    .learning-banner__statistics .statistics-item {
+        padding: 0;
+    }
+    .learning-banner__statistics .statistics-item > h2 {
+	    font: 700 38px/72px 'Montserrat', sans-serif!important;
+	}
+    /* .learning-banner__statistics .statistics-item:nth-child(even)::after,
+    .learning-banner__statistics .statistics-item:not(:last-child)::after,
+    .learning-banner__statistics .statistics-item:nth-child(odd)::after,
+    .learning-banner__statistics .statistics-item:first-child::before,
+    .learning-banner__statistics .statistics-item:nth-child(2)::before {
+        display: none;
+    } */
+    /* .learning-banner__statistics .statistics-item:nth-child(odd)::after {
+        content: '';
+    	position: absolute;
+    	border-radius: 50px;
+    	width: 1px;
+    	height: 80px;
+    	background: #fff;
+    	top: 10px;
+    	margin-left: 20px;
+    }
+    .learning-banner__statistics .statistics-item:first-child::before,
+    .learning-banner__statistics .statistics-item:nth-child(2)::before {
+        content: "";
+    	position: absolute;
+    	border-radius: 50px;
+    	width: 80px;
+    	height: 1px;
+    	background: #fff;
+    	bottom: -10px;
+        left: 20%;
+    } */
+}
+@media only screen and (max-width: 350px) {
+    .forceCommunityThemeHeaderCompact .themeLogo {
+        left: 50%!important;
+    }
+}

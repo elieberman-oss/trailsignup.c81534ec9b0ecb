@@ -1,0 +1,11 @@
+<design:component>
+    <design:attribute name="BotName" label="Bot Name"/>
+    <design:attribute name="ContactName" label="Contact Name"/>
+    <design:attribute name="Message1" label="Outbound Message 1"/>
+    <design:attribute name="Message2" label="Inbound Message 2"/>
+    <design:attribute name="Message3" label="Outbound Message 3"/>
+    <design:attribute name="Message4" label="Outbound Message 4"/>
+    <design:attribute name="Message5" label="Inbound Message 5"/>
+    <design:attribute name="Message6" label="Outbound Message 6"/>
+
+</design:component>

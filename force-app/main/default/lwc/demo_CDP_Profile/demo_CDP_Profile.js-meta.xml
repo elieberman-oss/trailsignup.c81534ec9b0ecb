@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>52.0</apiVersion>
+    <isExposed>true</isExposed>
+    <masterLabel>CVDP Profile</masterLabel>
+    <targets>
+        <target>lightning__RecordPage</target>
+    </targets>
+    <targetConfigs>
+        <targetConfig targets="lightning__RecordPage">
+            <property name="title" type="String" label="Title" default="CDP Profile"/>
+            <property name="backgroundColor" type="String" label="Background Color" default="rgb(188,129,22)"/>
+            <property name="cdpId" type="String" label="CDP ID" default="test@mail.com"/>
+            <property name="lineNumber" type="String" label="Number of Lines" datasource="1,2,3,4,5" default="3"/>
+            <property name="line1Icon" type="String" label="①Icon" datasource="Service, Marketing, Loyalty Management, Commerce, Cloud Storage" default="Service"/>
+            <property name="line1Label" type="String" label="①Label" default="Service Profiles (0)"/>
+            <property name="line2Icon" type="String" label="②Icon" datasource="Service, Marketing, Loyalty Management, Commerce, Cloud Storage" default="Marketing"/>
+            <property name="line2Label" type="String" label="②Label" default="Marketing (0)"/>
+            <property name="line3Icon" type="String" label="③Icon" datasource="Service, Marketing, Loyalty Management, Commerce, Cloud Storage" default="Loyalty Management"/>
+            <property name="line3Label" type="String" label="③Label" default="Loyalty Profiles (0)"/>
+            <property name="line4Icon" type="String" label="④Icon" datasource="Service, Marketing, Loyalty Management, Commerce, Cloud Storage" default="Commerce"/>
+            <property name="line4Label" type="String" label="④Label" default="Commerce (0)"/>
+            <property name="line5Icon" type="String" label="⑤Icon" datasource="Service, Marketing, Loyalty Management, Commerce, Cloud Storage" default="Cloud Storage"/>
+            <property name="line5Label" type="String" label="⑤Label" default="Cloud Storage (0)"/>
+            <property name="buttonText" type="String" label="Button Text" default="View Data Lineage"/>
+        </targetConfig>
+    </targetConfigs>
+</LightningComponentBundle>

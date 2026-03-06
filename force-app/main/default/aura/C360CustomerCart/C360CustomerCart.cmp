@@ -1,0 +1,93 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+    <aura:attribute name="ObjectTitle" type="String" default="Cart (2)"/>
+    <aura:attribute name="Icon" type="String" default="standard:store"/>
+    	<aura:attribute name="Item1Image" type="String" default="https://s3-us-west-2.amazonaws.com/nto-products/products1110/2001100.jpg"/>
+        <aura:attribute name="Item1Name" type="String" default="Women's Oso Hoodie"/>
+        <aura:attribute name="Item1Desc" type="String" default="If you like coarse, abrasive, gnarly-feeling fabrics, you'll hate this jacket. Ridiculously comfortable, this full zip jacket is made with silken fleece; a luxuriously cozy fleece that makes even the softest bunny fur feel a bit rough. Abrasion-resistant taffeta panels cover the shoulders, aiding in this hoodie's durability. Two sleek hand pockets provide space to stash your hands, or other petite items."/>
+        <aura:attribute name="Item1Price" type="String" default="112.00"/>
+    <aura:attribute name="Item1Size" type="String" default="Medium"/>
+        <aura:attribute name="Item1Number" type="String" default="NTO-0126"/>
+        	<aura:attribute name="Item2Image" type="String" default="https://s3-us-west-2.amazonaws.com/nto-products/products1110/2802100.jpg"/>
+        <aura:attribute name="Item2Name" type="String" default="Women's Double Track Guide"/>
+        <aura:attribute name="Item2Desc" type="String" default="Stay nimble as you run over roots and dodge tree branches wearing this supportive performance trail shoe. The women-specific construction creates a secure fit that addresses the needs of a narrow foot, small heel, and high arch. Constructed with Double-Track Guide to comfortably correct overpronation and encourage proper alignment throughout your stride."/>
+        <aura:attribute name="Item2Price" type="String" default="104.00"/>
+    <aura:attribute name="Item2Size" type="String" default="Women's 8"/>
+        <aura:attribute name="Item2Number" type="String" default="NTO-4271"/>
+
+
+    
+    
+    
+<lightning:card title="{!v.ObjectTitle}" iconName="{!v.Icon}" variant="base">
+    <aura:set attribute="actions">
+        <lightning:button class="slds-theme_neutral" iconPosition="left" variant="neutral" type="button" label="Add Items"></lightning:button>
+        <lightning:button class="slds-theme_brand" iconPosition="left" variant="brand" type="button" label="Buy Selected Items"></lightning:button>
+    </aura:set>
+    <div class="slds-card__body_inner">
+        <ul class="slds-has-dividers_bottom-space">
+            <li class="slds-item">
+                <lightning:layout horizontalAlign="spread">
+                    <lightning:layoutItem>
+                        <div class="slds-media">
+                            <div class="slds-media__figure"><img style="max-width:100px;" src="{!v.Item1Image}" height="65px"></img>
+                            </div>
+                            <div class="slds-media__body"><a target="_blank" class="slds-text-link" href="">{!v.Item1Name}</a>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.Item1Desc}</p>
+                                </div>
+                                <ul class="slds-list_horizontal slds-has-dividers_left">
+                                    <li class="slds-item">
+                                        <div class="slds-text-title slds-text-color_default">${!v.Item1Price}</div>
+                                    </li>
+                                    <li class="slds-item">
+                                        <div class="slds-text-title slds-text-color_default">{!v.Item1Size}</div>
+                                    </li>
+                                    <li class="slds-item">
+                                        <div class="slds-text-title slds-text-color_default">{!v.Item1Number}</div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="slds-media__figure slds-media__figure_reverse"></div>
+                        </div>
+                    </lightning:layoutItem>
+                    <lightning:layoutItem>
+                        <div style="padding-top:15px">
+                        <lightning:input type="checkbox-button" label=""></lightning:input>
+                                                                        </div>                    </lightning:layoutItem>
+                </lightning:layout>
+            </li>
+            <li class="slds-item">
+                <lightning:layout horizontalAlign="spread">
+                    <lightning:layoutItem>
+                        <div class="slds-media">
+                            <div class="slds-media__figure"><img style="max-width:100px;" src="{!v.Item2Image}" height="65px"></img>
+                            </div>
+                            <div class="slds-media__body"><a target="_blank" class="slds-text-link" href="">{!v.Item2Name}</a>
+                                <div style="font-size: 0.8125rem;">
+                                    <p>{!v.Item2Desc}</p>
+                                </div>
+                                <ul class="slds-list_horizontal slds-has-dividers_left">
+                                    <li class="slds-item">
+                                        <div class="slds-text-title slds-text-color_default">${!v.Item2Price}</div>
+                                    </li>
+                                    <li class="slds-item">
+                                        <div class="slds-text-title slds-text-color_default">{!v.Item2Size}</div>
+                                    </li>
+                                    <li class="slds-item">
+                                        <div class="slds-text-title slds-text-color_default">{!v.Item2Number}</div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="slds-media__figure slds-media__figure_reverse"></div>
+                        </div>
+                    </lightning:layoutItem>
+                    <lightning:layoutItem>
+                        <div style="padding-top:15px">
+                        <lightning:input type="checkbox-button" label=""></lightning:input>
+                                                                        </div>                    </lightning:layoutItem>
+                </lightning:layout>
+            </li>
+        </ul>
+    </div>
+</lightning:card>
+</aura:component>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata" fqn="helloWorld">
+  <apiVersion>52.0</apiVersion>
+  <isExposed>true</isExposed>
+  <targets>
+    <target>lightning__AppPage</target>
+    <target>lightning__RecordPage</target>
+    <target>lightning__HomePage</target>
+  </targets>
+
+  <targetConfigs>  
+    <targetConfig targets="lightning__HomePage,lightning__RecordPage">
+        <property name="Location" type="String" default="Zurich, Switzerland" label="Location"/>
+        <property name="Avatar" type="String" default="https://www.lightningdesignsystem.com/assets/images/avatar2.jpg" label="Profile Picture (URL)"/>
+
+        <property name="Attr1Label" type="String" default="Customer ID" label="1. Label"/>
+        <property name="Attr1Value" type="String" default="12422311" label="1. Value"/>
+        <property name="Attr1Icon" type="String" default="utility:identity" label="1. Icon (use SLDS Icons)"/>
+
+        <property name="Attr2Label" type="String" default="Email Address" label="2. Label"/>
+        <property name="Attr2Value" type="String" default="alicia95@gmail.com" label="2. Value"/>
+        <property name="Attr2Icon" type="String" default="utility:email" label="2. Icon (use SLDS Icons)"/>
+
+        <property name="Attr3Label" type="String" default="Loyalty Status" label="3. Label"/>
+        <property name="Attr3Value" type="String" default="Silver" label="3. Value"/>
+        <property name="Attr3Icon" type="String" default="utility:favorite" label="3. Icon (use SLDS Icons)"/>
+
+        <property name="Attr4Label" type="String" default="Segments" label="4. Label"/>
+        <property name="Attr4Value" type="String" default="Frequent Shoppers" label="4. Value"/>
+        <property name="Attr4Icon" type="String" default="utility:chart" label="4. Icon (use SLDS Icons)"/>        
+
+        <property name="Attr5Label" type="String" default="Lifetime Value" label="5. Label"/>
+        <property name="Attr5Value" type="String" default="$2,433.24" label="5. Value"/>
+        <property name="Attr5Icon" type="String" default="utility:cart" label="5. Icon (use SLDS Icons)"/>                
+
+        <property name="Attr6Label" type="String" default="Propensity to Purchase" label="6. Label"/>
+        <property name="Attr6Value" type="String" default="More Likely" label="6. Value"/>
+        <property name="Attr6Bar" type="Integer" default="80" label="Bar completion percentage"/>                        
+        <property name="Attr6Icon" type="String" default="utility:magicwand" label="6. Icon (use SLDS Icons)"/>                        
+
+        <property name="Attr7Label" type="String" default="Engagement Score" label="6. Label"/>
+        <property name="Attr7Value" type="String" default="85 %" label="5. Value"/>
+        <property name="Attr7DescriptionLine1" type="String" default="Highly Engaged" label="Description Line 1"/>                                
+        <property name="Attr7DescriptionLine2" type="String" default="Compared to 12k similar audience" label="Description Line 2"/>                                
+        <property name="Attr7Icon" type="String" default="utility:magicwand" label="7. Icon (use SLDS Icons)"/>                                
+    </targetConfig>
+</targetConfigs>
+
+
+</LightningComponentBundle>

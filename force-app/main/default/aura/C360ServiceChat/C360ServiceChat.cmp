@@ -1,0 +1,106 @@
+<aura:component implements="flexipage:availableForAllPageTypes,flexipage:availableForRecordHome,force:hasRecordId" access="global" >
+        <aura:attribute name="BotName" type="String" default="NTOBot"/>
+		<aura:attribute name="ContactName" type="String" default="Lauren Bailey"/>
+    	<aura:attribute name="Message1" type="String" default="Before you go, there are two items in your cart on sale which ends today. Would you like to complete your order?"/>
+    	<aura:attribute name="Message2" type="String" default="Sure Why Not!"/>
+    	<aura:attribute name="Message3" type="String" default="Great! The two items in your cart are:
+                            Women's Oso Hoodie: $112.00 and Women's Double-Track Guide: $104.00. Total for this order will be $218.00"/>
+    	<aura:attribute name="Message4" type="String" default="Would you like me to use the card on file ending in 4299?"/>
+    	<aura:attribute name="Message5" type="String" default="Yes"/>
+    	<aura:attribute name="Message6" type="String" default="Fantastic. Your order #4519082 has been completed. You will get an SMS when it is ready for pickup. Is there anything else I can help you with?"/>
+
+    
+    
+
+<div class="slds-p-around_x-small slds-p-top_x-small slds-p-right_x-small slds-p-bottom_x-small slds-p-left_x-small slds-card">
+    <div class="slds-chat-bookend">
+        <lightning:icon class="slds-m-right_x-small" iconName="utility:chat" size="x-small"></lightning:icon>
+        <div style="font-size: 0.8125rem;">
+            <p>{!v.BotName} Chat started by <strong>{!v.ContactName}</strong> • 4:59 PM</p>
+        </div>
+    </div>
+  
+    <section role="log" class="slds-chat  ">
+        <ul class="slds-chat-list">
+            <li style="background-color: " class="slds-chat-listitem slds-chat-listitem_outbound">
+                <div class="slds-chat-message">
+                    <div class="slds-chat-message__body">
+                        <div class="slds-chat-message__text slds-chat-message__text_outbound"><span>{!v.Message1}</span></div>
+                        <div class="slds-chat-message__meta">{!v.BotName} • 4:59 PM</div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+    
+    <section role="log" class="slds-chat  ">
+        <ul class="slds-chat-list">
+            <li class="slds-chat-listitem slds-chat-listitem_inbound">
+                <div class="slds-chat-message">
+                    <div class="slds-chat-message__body">
+                        <div class="slds-chat-message__text slds-chat-message__text_inbound"><span>{!v.Message2}</span></div>
+                        <div class="slds-chat-message__meta">{!v.ContactName} • 4:59 PM</div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+    
+        <section role="log" class="slds-chat  ">
+        <ul class="slds-chat-list">
+            <li class="slds-chat-listitem slds-chat-listitem_outbound">
+                <div class="slds-chat-message">
+                    <div class="slds-chat-message__body">
+                        <div  class="slds-chat-message__text slds-chat-message__text_outbound"><span>{!v.Message3}
+</span></div>
+                    </div>
+                </div>
+            </li>
+            <li class="slds-chat-listitem slds-chat-listitem_outbound">
+                <div class="slds-chat-message">
+                    <div class="slds-chat-message__body">
+                        <div  class="slds-chat-message__text slds-chat-message__text_outbound"><span>{!v.Message4}</span></div>
+                        <div class="slds-chat-message__meta">{!v.BotName} • 4:59 PM</div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+    
+    <section role="log" class="slds-chat  ">
+        <ul class="slds-chat-list">
+            <li class="slds-chat-listitem slds-chat-listitem_inbound">
+                <div class="slds-chat-message">
+                    <div class="slds-chat-message__body">
+                        <div class="slds-chat-message__text slds-chat-message__text_inbound"><span>{!v.Message5}</span></div>
+                        <div class="slds-chat-message__meta">{!v.ContactName} • 4:59 PM </div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+    <section role="log" class="slds-chat  ">
+        <ul class="slds-chat-list">
+            <li class="slds-chat-listitem slds-chat-listitem_outbound">
+                <div class="slds-chat-message">
+                    <div class="slds-chat-message__body">
+                        <div  class="slds-chat-message__text slds-chat-message__text_outbound"><span>{!v.Message6}</span></div>
+                        <div class="slds-chat-message__meta">{!v.BotName}  • 4:59 PM</div>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </section>
+    
+    <lightning:layout class="slds-p-around_xx-small slds-p-top_xx-small slds-p-right_xx-small slds-p-bottom_xx-small slds-p-left_xx-small" horizontalAlign="spread">
+        <lightning:buttonGroup>
+            <lightning:buttonIcon alternativeText="" iconClass="" variant="border-filled" type="button" iconName="utility:link" size="medium"></lightning:buttonIcon>
+            <lightning:buttonIcon alternativeText="" iconClass="" variant="border-filled" type="button" iconName="utility:change_owner" size="medium"></lightning:buttonIcon>
+            <lightning:buttonIcon alternativeText="" iconClass="" variant="border-filled" type="button" iconName="utility:adduser" size="medium"></lightning:buttonIcon>
+            <lightning:buttonIcon alternativeText="" iconClass="" variant="border-filled" type="button" iconName="utility:lower_flag" size="medium"></lightning:buttonIcon>
+        </lightning:buttonGroup>
+        <lightning:button class="slds-theme_destructive" iconPosition="left" variant="destructive" label="End Chat"></lightning:button>
+    </lightning:layout>
+    <lightning:textarea label="Input label" placeholder="Type a message..." variant="label-hidden"></lightning:textarea>
+</div>
+</aura:component>

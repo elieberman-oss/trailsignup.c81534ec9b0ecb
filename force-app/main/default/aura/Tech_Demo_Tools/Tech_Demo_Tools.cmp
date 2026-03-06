@@ -1,0 +1,47 @@
+<aura:component implements="flexipage:availableForAllPageTypes" access="global">
+
+    <div>
+        
+        <div class="slds-page-header">
+          <div class="slds-page-header__row">
+            <h3 class="slds-card__header-title slds-text-heading_large">
+                Tech IDO Demo Tools
+            </h3>
+          </div>
+          <div class="slds-p-around_medium">
+              Get your Tech IDO demo ready with a click of a button:
+          </div>
+        </div>
+        <!-- Action 1 -->
+               <div class="slds-card">
+                   
+            <div class="slds-p-around_medium">
+                1) Press this button to run the Pipeline Management Agent
+            </div>
+			<div class="slds-align_absolute-center">
+	            <lightning:button label="Run Pipeline Management Agent" title="Run Pipeline Management Agent" onclick="{! c.handleClick1 }"/>
+            </div>
+            <div class="slds-notify__content">
+                <lightning:flow aura:id="flow1" onstatuschange="{!c.statusChange}"/>
+            </div> 
+              </div>
+       <!-- Action 2 -->
+		
+               <div class="slds-card">
+                   
+            <div class="slds-p-around_medium">
+                2) Press this button to reset the Exec Home dashboard
+            </div>
+			<div class="slds-align_absolute-center">
+	            <lightning:button label="Reset Exec Home DB" title="Reset Exec Home DB" onclick="{! c.handleClick2 }"/>
+            </div>
+            <div class="slds-notify__content">
+                <lightning:flow aura:id="flow2" onstatuschange="{!c.statusChange}"/>
+            </div>                   
+
+        		</div>
+        
+        
+        
+    </div>
+</aura:component>

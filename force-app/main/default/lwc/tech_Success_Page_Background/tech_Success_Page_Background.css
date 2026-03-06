@@ -1,0 +1,38 @@
+.banner {
+    --banner-bg-color: white;
+    --banner-text-color: black;
+}
+
+.banner {
+    background-color: var(--banner-bg-color);
+    color: var(--banner-text-color);
+}
+
+.checkoutBtn {
+    --btn-bg-color: green;
+    --btn-text-color: white;
+    --btn-bg-hover: green;
+    --btn-text-hover: white;
+}
+
+.checkoutBtn {
+    background-color: var(--btn-bg-color);
+    color: var(--btn-text-color);
+}
+
+.checkoutBtn:hover {
+    background-color: var(--btn-bg-hover);
+    color: var(--btn-text-hover);
+}
+
+.wrap {
+    display: inline-block;
+    position: relative;
+}
+
+.wrap img + .content {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}

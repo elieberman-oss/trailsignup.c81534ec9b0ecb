@@ -1,0 +1,81 @@
+.THIS .center-card{
+    vertical-align:middle;
+    padding-top:10px;
+    height:75px;
+    padding-left:5px;
+    float:left;
+}
+.THIS .right-center-card{
+    padding-top:5px;
+    padding-right:15px;
+    float:right;
+}
+.THIS .top-card{
+    float:left;
+    border-top-left-radius:4px;
+    border-top-right-radius:4px;
+    text-align:center;
+    vertical-align:middle;
+    background-color: rgb(149, 203, 252);
+    width:100%;
+    /*min-height:92px;
+    border-bottom:thin solid #d8dde5;*/
+    background-image:url('/_slds/images/einstein-headers/einstein-header-background.svg?cache=3655c827');
+    background-size: cover;
+    margin-top:-1px;
+}
+.THIS .top-card h1{
+    font-size:16px;
+    padding-bottom:3px;
+    float:left;
+    margin-top:17px;
+    margin-left:3px;
+    vertical-align:middle;
+}
+.THIS .top-card img{
+    margin-bottom:-6px;
+}
+.THIS .bottom-card{
+    background-color:#ffffff;
+    width:100%;
+    min-height:100px;
+    padding-bottom:15px;
+    border-bottom-right-radius:4px;
+    border-bottom-left-radius:4px;
+    padding-top: 10px;
+}
+.THIS .bottom-card li{
+    padding-bottom:8px;
+}
+.THIS .bottom-card li img{
+    margin-top:-3px;
+    padding-right:4px;
+}
+.THIS .bottom-card h3{
+    padding-top:7px;
+    padding-bottom:8px;
+    font-size:14px;
+}
+.cTech_Einstein_Predictions .slds-button {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+.THIS .factor-inline > * {
+    display: inline;
+}
+.THIS .factor-description * {
+    display: inline;
+}
+.THIS .factor-value_green {
+    color: rgb(46, 132, 74);
+}
+.THIS .factor-value_red {
+    color: rgb(186, 5, 23);    
+}
+.THIS .prediction-title {
+    color: #666;
+}
+.THIS .prediction-value {
+    font-size: 1.25rem;
+    font-weight: bold;
+}

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Tech_Cloud_Risk_Detail__c</fullName>
+    <label>Risk Detail</label>
+    <required>false</required>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Tech_Cloud_Key_Risk_Category__c</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Partner</fullName>
+                <default>false</default>
+                <label>Partner</label>
+            </value>
+            <value>
+                <fullName>Professional Services</fullName>
+                <default>false</default>
+                <label>Professional Services</label>
+            </value>
+            <value>
+                <fullName>Product Defect</fullName>
+                <default>false</default>
+                <label>Product Defect</label>
+            </value>
+            <value>
+                <fullName>Product Feature Gap</fullName>
+                <default>false</default>
+                <label>Product Feature Gap</label>
+            </value>
+            <value>
+                <fullName>Pricing/Packaging Change</fullName>
+                <default>false</default>
+                <label>Pricing/Packaging Change</label>
+            </value>
+            <value>
+                <fullName>Potential License Reduction</fullName>
+                <default>false</default>
+                <label>Potential License Reduction</label>
+            </value>
+            <value>
+                <fullName>Lack of Executive Relationship</fullName>
+                <default>false</default>
+                <label>Lack of Executive Relationship</label>
+            </value>
+            <value>
+                <fullName>Internal Enablement Issues</fullName>
+                <default>false</default>
+                <label>Internal Enablement Issues</label>
+            </value>
+            <value>
+                <fullName>Lack of Internal Sponsorship/Champion</fullName>
+                <default>false</default>
+                <label>Lack of Internal Sponsorship/Champion</label>
+            </value>
+            <value>
+                <fullName>New Security Policies/Regulations</fullName>
+                <default>false</default>
+                <label>New Security Policies/Regulations</label>
+            </value>
+            <value>
+                <fullName>Technical Issues</fullName>
+                <default>false</default>
+                <label>Technical Issues</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Implementation</controllingFieldValue>
+            <valueName>Partner</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Implementation</controllingFieldValue>
+            <valueName>Professional Services</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Product Defect</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Product</controllingFieldValue>
+            <valueName>Product Feature Gap</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Value/Pricing</controllingFieldValue>
+            <valueName>Pricing/Packaging Change</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Merger &amp; Acquisition</controllingFieldValue>
+            <valueName>Potential License Reduction</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Adoption</controllingFieldValue>
+            <valueName>Internal Enablement Issues</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Adoption</controllingFieldValue>
+            <valueName>Lack of Internal Sponsorship/Champion</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Adoption</controllingFieldValue>
+            <valueName>Technical Issues</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Account Management</controllingFieldValue>
+            <valueName>Lack of Executive Relationship</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Self-Inflicted</controllingFieldValue>
+            <valueName>New Security Policies/Regulations</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

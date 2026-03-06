@@ -1,0 +1,35 @@
+<template>
+    <div class="slds-card wrapper" style={getBGColor}>
+        <img src={backgroundImage} class="background-image">
+        <div class="body">
+            <section class="header-section">
+                <div>
+                    <h1>{title}</h1>
+                    <span class="id-row">ID: {cdpId}</span>
+                </div>
+                <div>
+                    <lightning-icon icon-name="utility:chevrondown" title="Dropdown" size="x-small"></lightning-icon>
+                </div>
+            </section>
+            <div class="category-section">
+                <template for:each={lines} for:item="line" for:index="idx">
+                    <div key={line.idx}>
+                        <div class="category-row">
+                            <div>
+                                <img src={line.Icon} class="category-icon"/>
+                                <span>{line.Label}</span>
+                            </div>
+                            <div>
+                                <lightning-icon icon-name="utility:new_window" title="New Window" class="window-icon" size="x-small"></lightning-icon>
+                            </div>
+                        </div>
+                        <hr>
+                    </div>
+                </template>
+            </div>
+            <div class="lineage-button">
+                {buttonText}
+            </div>
+        </div>
+    </div>
+</template>
